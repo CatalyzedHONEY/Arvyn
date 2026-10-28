@@ -228,6 +228,8 @@ def get_requirement_detail(requirement_id: int):
                     requirement.requirement_identifier
                 ),
                 "clause_reference": requirement.clause_reference,
+                "source_page": requirement.source_page,
+                "source_line": requirement.source_line,
                 "original_text": requirement.original_text,
                 "category": requirement.category,
                 "validation_status": "unverified_candidate",
