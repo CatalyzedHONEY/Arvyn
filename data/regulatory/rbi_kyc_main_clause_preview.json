@@ -1,7 +1,7 @@
 {
   "source_document": "RBI-KYC-MD-2016",
   "candidate_count": 76,
-  "notice": "Preliminary classifications only. No candidates have been deleted or legally validated.",
+  "notice": "Preliminary review suggestions only. Original candidate text is retained. No candidates have been deleted or legally validated.",
   "candidates": [
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -11,7 +11,8 @@
       "opening_text": "Accordingly, in exercise of the powers conferred by sections 35A of the Banking",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_introductory_or_preamble"
+      "review_classification": "review_introductory_or_preamble",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -21,7 +22,8 @@
       "opening_text": "Short Title and Commencement.",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -31,7 +33,8 @@
       "opening_text": "Applicability",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -41,7 +44,8 @@
       "opening_text": "Definitions",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -51,7 +55,8 @@
       "opening_text": "7“Controlling ownership interest” means ownership of/entitlement to more",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_possible_nested_definition"
+      "review_classification": "review_possible_definition",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -61,7 +66,8 @@
       "opening_text": "“Control” shall include the right to appoint majority of the directors or to",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_possible_nested_definition"
+      "review_classification": "review_possible_definition",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -71,7 +77,8 @@
       "opening_text": "(a) There shall be a Know Your Customer (KYC) policy duly approved by the Board",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_subclause",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -81,7 +88,8 @@
       "opening_text": "The KYC policy shall include following four key elements:",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -91,7 +99,8 @@
       "opening_text": "Designated Director:",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading_or_list_intro",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -101,7 +110,8 @@
       "opening_text": "Principal Officer:",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading_or_list_intro",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -111,7 +121,8 @@
       "opening_text": "Compliance of KYC policy",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -121,7 +132,8 @@
       "opening_text": "REs shall frame a Customer Acceptance Policy.",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -131,7 +143,8 @@
       "opening_text": "Without prejudice to the generality of the aspect that Customer Acceptance Policy",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -141,7 +154,8 @@
       "opening_text": "Customer Acceptance Policy shall not result in denial of banking/financial facility",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -151,7 +165,8 @@
       "opening_text": "For Risk Management, REs shall have a risk -based approach which includes the",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -161,7 +176,8 @@
       "opening_text": "REs shall undertake identification of customers in the following cases:",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -171,7 +187,8 @@
       "opening_text": "For the purpose of verifying the identity of customers at the time of",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -181,7 +198,8 @@
       "opening_text": "54Deleted",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_deleted_clause"
+      "review_classification": "review_deleted_or_omitted_text",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -191,7 +209,8 @@
       "opening_text": "55For undertaking CDD, REs shall obtain the following from an individual while",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -201,7 +220,8 @@
       "opening_text": "Accounts opened using Aadhaar OTP based e-KYC, in non-face-to-face mode, are",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -211,7 +231,8 @@
       "opening_text": "62REs may undertake V-CIP to carry out:",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading_or_list_intro",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -221,7 +242,8 @@
       "opening_text": "70Deleted",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_deleted_clause"
+      "review_classification": "review_deleted_or_omitted_text",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -231,7 +253,8 @@
       "opening_text": "71Deleted",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_deleted_clause"
+      "review_classification": "review_deleted_or_omitted_text",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -241,7 +264,8 @@
       "opening_text": "72Deleted",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_deleted_clause"
+      "review_classification": "review_deleted_or_omitted_text",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -251,7 +275,8 @@
       "opening_text": "Deleted",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_deleted_clause"
+      "review_classification": "review_deleted_or_omitted_text",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -261,7 +286,8 @@
       "opening_text": "73Notwithstanding anything contained in paragraph 16 and as an alternative",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -271,7 +297,8 @@
       "opening_text": "79Simplified procedure for opening accounts by Non- Banking Finance",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -281,7 +308,8 @@
       "opening_text": "82Deleted.",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_deleted_clause"
+      "review_classification": "review_deleted_or_omitted_text",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -291,7 +319,8 @@
       "opening_text": "83KYC verification once done by one branch/office of the RE shall be valid for",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -301,7 +330,8 @@
       "opening_text": "84For opening an account in the name of a sole proprietary firm, CDD of the",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -311,7 +341,8 @@
       "opening_text": "85In addition to the above, any two of the following documents or the equivalent e-",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -321,7 +352,8 @@
       "opening_text": "In cases where the REs are satisfied that it is not possible to furnish two such",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -331,7 +363,8 @@
       "opening_text": "88For opening an account of a company , certified copies of each of the following",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -341,7 +374,8 @@
       "opening_text": "93For opening an account of a partnership firm , the certified copies of each of the",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -351,7 +385,8 @@
       "opening_text": "98For opening an account of a trust , certified copies of each of the following",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -361,7 +396,8 @@
       "opening_text": "For opening an account of a Legal Person who is not a natural person, the",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -371,7 +407,8 @@
       "opening_text": "110REs shall undertake on- going due diligence of customers to ensure that their",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -381,7 +418,8 @@
       "opening_text": "Without prejudice to the generality of factors that call for close monitoring following",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -391,7 +429,8 @@
       "opening_text": "The extent of monitoring shall be aligned with the risk category of the customer.",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -401,7 +440,8 @@
       "opening_text": "112Updation / Periodic Updation of KYC",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -411,7 +451,8 @@
       "opening_text": "125In case of existing customers, RE shall obtain the Permanent Account Number",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -421,7 +462,8 @@
       "opening_text": "126Enhanced Due Diligence (EDD) for non- face-to-face customer",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -431,7 +473,8 @@
       "opening_text": "127Accounts of Politically Exposed Persons (PEPs)",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -441,7 +484,8 @@
       "opening_text": "Client accounts opened by professional intermediaries:",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading_or_list_intro",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -451,7 +495,8 @@
       "opening_text": "129Simplified norms for Self Help Groups (SHGs)",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -461,7 +506,8 @@
       "opening_text": "Procedure to be followed by banks while opening account s of foreign",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -471,7 +517,8 @@
       "opening_text": "Simplified KYC norms for Foreign Portfolio Investors (FPIs)",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -481,7 +528,8 @@
       "opening_text": "131The following steps shall be taken regarding maintenance, preservation and",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -491,7 +539,8 @@
       "opening_text": "REs shall furnish to the Director, Financial Intelligence Unit- India (FIU-IND),",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -501,7 +550,8 @@
       "opening_text": "The reporting formats and comprehensive reporting format guide, prescribed/",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -511,7 +561,8 @@
       "opening_text": "134While furnishing information to the Director, FIU -IND, delay of each day in",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -521,7 +572,8 @@
       "opening_text": "Robust software, throwing alerts when the transactions are inconsistent with",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -531,7 +583,8 @@
       "opening_text": "135Obligations under the Unlawful Activities (Prevention) (UAPA) Act, 1967:",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading_or_list_intro",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -541,7 +594,8 @@
       "opening_text": "138Obligations under Weapons of Mass Destruction (WMD) and their",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -551,7 +605,8 @@
       "opening_text": "REs shall verify every day, the ‘UNSCR 1718 Sanctions List of Designated",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -561,7 +616,8 @@
       "opening_text": "Jurisdictions that do not or insufficiently apply the FATF Recommendations",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -571,7 +627,8 @@
       "opening_text": "145Secrecy Obligations and Sharing of Information:",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading_or_list_intro",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -581,7 +638,8 @@
       "opening_text": "147CDD Procedure and sharing KYC information with Central KYC Records",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -591,7 +649,8 @@
       "opening_text": "Reporting requirement under Foreign Account Tax Compliance Act (FATCA)",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -601,7 +660,8 @@
       "opening_text": "Period for presenting payment instruments",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -611,7 +671,8 @@
       "opening_text": "151Operation of Bank Accounts & Money Mules",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -621,7 +682,8 @@
       "opening_text": "Collection of Account Payee Cheques",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -631,7 +693,8 @@
       "opening_text": "(a) 152A Unique Customer Identification Code (UCIC) shall be allotted while",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_subclause",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -641,7 +704,8 @@
       "opening_text": "154Introduction of New Technologies",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -651,7 +715,8 @@
       "opening_text": "155Correspondent Banking",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -661,7 +726,8 @@
       "opening_text": "156Wire Transfer",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -671,7 +737,8 @@
       "opening_text": "Issue and Payment of Demand Drafts, etc.,",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -681,7 +748,8 @@
       "opening_text": "160Quoting of PAN",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -691,7 +759,8 @@
       "opening_text": "Selling Third party products",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -701,7 +770,8 @@
       "opening_text": "At-par cheque facility availed by co-operative banks",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -711,7 +781,8 @@
       "opening_text": "Issuance of Prepaid Payment Instruments (PPIs):",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_heading_or_list_intro",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -721,7 +792,8 @@
       "opening_text": "162Hiring of Employees and Employee training",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -731,7 +803,8 @@
       "opening_text": "163Deleted",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "review_deleted_clause"
+      "review_classification": "review_deleted_or_omitted_text",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -741,7 +814,8 @@
       "opening_text": "With the issue of these directions, the instructions / guidelines contained in the",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -751,7 +825,8 @@
       "opening_text": "All approvals / acknowledgements given under the above circulars shall be",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "review_possible_obligation",
+      "review_status": "needs_manual_source_verification"
     },
     {
       "source_document": "RBI-KYC-MD-2016",
@@ -761,7 +836,8 @@
       "opening_text": "All the repealed circulars are deemed to have been in force prior to the coming into",
       "candidate_type": "numbered",
       "extraction_status": "needs_review",
-      "review_classification": "unclassified_needs_manual_review"
+      "review_classification": "unclassified_needs_manual_review",
+      "review_status": "needs_manual_source_verification"
     }
   ]
 }

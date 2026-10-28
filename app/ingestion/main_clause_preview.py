@@ -1,5 +1,6 @@
 
 import json
+import re
 from pathlib import Path
 
 
@@ -13,17 +14,55 @@ OUTPUT_FILE = Path(
 
 
 def classify_candidate(candidate):
+    """Suggest a review category without validating legal meaning."""
     text = candidate["opening_text"].strip()
     page = candidate["source_page"]
+    lower_text = text.lower()
 
     if page == 3:
         return "review_introductory_or_preamble"
 
-    if text.lstrip("0123456789 ").startswith(("“", '"')):
-        return "review_possible_nested_definition"
+    if "deleted" in lower_text or "omitted" in lower_text:
+        return "review_deleted_or_omitted_text"
 
-    if "deleted" in text.lower():
-        return "review_deleted_clause"
+    if re.match(
+        r"^\s*(?:\d+\s*)?[\"“‘]",
+        text,
+    ):
+        return "review_possible_definition"
+
+    if re.match(
+        r"^(?:definitions|short title and commencement|"
+        r"applicability|scope|title)\s*[:.]?$",
+        text,
+        re.IGNORECASE,
+    ):
+        return "review_possible_heading"
+
+    if re.match(
+        r"^(?:explanation|provided that|"
+        r"provided further that|exception|illustration)\b",
+        text,
+        re.IGNORECASE,
+    ):
+        return "review_possible_proviso_or_explanation"
+
+    if re.match(
+        r"^(?:\([a-z0-9ivx]+\)\s*)+",
+        text,
+        re.IGNORECASE,
+    ):
+        return "review_possible_subclause"
+
+    if re.search(
+        r"\b(shall|must|required to|is required to|"
+        r"are required to|should)\b",
+        lower_text,
+    ):
+        return "review_possible_obligation"
+
+    if text.endswith(":"):
+        return "review_possible_heading_or_list_intro"
 
     return "unclassified_needs_manual_review"
 
@@ -49,12 +88,16 @@ def main():
         candidate["review_classification"] = (
             classify_candidate(candidate)
         )
+        candidate["review_status"] = (
+            "needs_manual_source_verification"
+        )
 
     result = {
         "source_document": data["source_document"],
         "candidate_count": len(candidates),
         "notice": (
-            "Preliminary classifications only. "
+            "Preliminary review suggestions only. "
+            "Original candidate text is retained. "
             "No candidates have been deleted or legally validated."
         ),
         "candidates": candidates,
@@ -89,7 +132,8 @@ def main():
     for classification, count in sorted(counts.items()):
         print(f"{classification}: {count}")
 
-    print(f"\nOutput file: {OUTPUT_FILE}")
+    print("\nAll candidates still require manual verification.")
+    print(f"Output file: {OUTPUT_FILE}")
 
 
 if __name__ == "__main__":
