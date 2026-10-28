@@ -1,0 +1,415 @@
+{
+  "source_document": "RBI-KYC-MD-2016",
+  "pages_processed": 107,
+  "proposed_change_count": 45,
+  "audit_match_count": 45,
+  "missing_audit_match_count": 0,
+  "notice": "Review preview only. Original page text remains untouched. Each proposed change must be checked against the original PDF.",
+  "proposed_changes": [
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 4,
+      "source_line": 10,
+      "original_line": "(c) 2The Frequently Asked Questions (FAQs) on KYC may be accessed at the ",
+      "proposed_line": "(c) The Frequently Asked Questions (FAQs) on KYC may be accessed at the ",
+      "suspected_footnote_number": 2,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 4,
+      "source_line": 13,
+      "original_line": "(a) 3The provisions of these Directions shall apply to every entity regulated by ",
+      "proposed_line": "(a) The provisions of these Directions shall apply to every entity regulated by ",
+      "suspected_footnote_number": 3,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 17,
+      "source_line": 15,
+      "original_line": "(c) 36Further, the name, designation, address and contact details of the ",
+      "proposed_line": "(c) Further, the name, designation, address and contact details of the ",
+      "suspected_footnote_number": 36,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 17,
+      "source_line": 25,
+      "original_line": "(c) 37Further, the name, designation, address and contact details of the Principal ",
+      "proposed_line": "(c) Further, the name, designation, address and contact details of the Principal ",
+      "suspected_footnote_number": 37,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 9,
+      "original_line": "(b) 38No account is opened where the RE is unable to apply appropriate CDD ",
+      "proposed_line": "(b) No account is opened where the RE is unable to apply appropriate CDD ",
+      "suspected_footnote_number": 38,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 18,
+      "original_line": "(e) 39Additional information, where such information requirement has not been ",
+      "proposed_line": "(e) Additional information, where such information requirement has not been ",
+      "suspected_footnote_number": 39,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 21,
+      "original_line": "(f) 40REs shall apply the CDD procedure at the UCIC level. Thus, if an existing  ",
+      "proposed_line": "(f) REs shall apply the CDD procedure at the UCIC level. Thus, if an existing  ",
+      "suspected_footnote_number": 40,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 29,
+      "original_line": "(i) 41Suitable system is put in place to ensure that the identity of the customer does ",
+      "proposed_line": "(i) Suitable system is put in place to ensure that the identity of the customer does ",
+      "suspected_footnote_number": 41,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 32,
+      "original_line": "(j) 42Where Permanent Account Number (PAN) is obtained, the same shall be ",
+      "proposed_line": "(j) Where Permanent Account Number (PAN) is obtained, the same shall be ",
+      "suspected_footnote_number": 42,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 20,
+      "source_line": 3,
+      "original_line": "(k) 43Where an equivalent e- document is obtained from the customer, RE shall ",
+      "proposed_line": "(k) Where an equivalent e- document is obtained from the customer, RE shall ",
+      "suspected_footnote_number": 43,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 20,
+      "source_line": 6,
+      "original_line": "(l) 44Where Goods and Services Tax (GST) details are available, the GST number ",
+      "proposed_line": "(l) Where Goods and Services Tax (GST) details are available, the GST number ",
+      "suspected_footnote_number": 44,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 21,
+      "source_line": 9,
+      "original_line": "(b) 47Broad principles may be laid down by the REs for risk -categorisation of ",
+      "proposed_line": "(b) Broad principles may be laid down by the REs for risk -categorisation of ",
+      "suspected_footnote_number": 47,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 21,
+      "source_line": 11,
+      "original_line": "(c) 48Risk categorisation shall be undertaken based on parameters such as ",
+      "proposed_line": "(c) Risk categorisation shall be undertaken based on parameters such as ",
+      "suspected_footnote_number": 48,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 21,
+      "source_line": 20,
+      "original_line": "(d) 49The risk categorisation of a customer and the specific reasons for such ",
+      "proposed_line": "(d) The risk categorisation of a customer and the specific reasons for such ",
+      "suspected_footnote_number": 49,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 22,
+      "source_line": 7,
+      "original_line": "(b) 51Carrying out any international money transfer operations for a person who is not ",
+      "proposed_line": "(b) Carrying out any international money transfer operations for a person who is not ",
+      "suspected_footnote_number": 51,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 22,
+      "source_line": 29,
+      "original_line": "(a) 53Records or the information of the customer due diligence carried out by the ",
+      "proposed_line": "(a) Records or the information of the customer due diligence carried out by the ",
+      "suspected_footnote_number": 53,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 33,
+      "source_line": 14,
+      "original_line": "(g) 76Notwithstanding anything contained in clauses (e) and (f) above, the small ",
+      "proposed_line": "(g) Notwithstanding anything contained in clauses (e) and (f) above, the small ",
+      "suspected_footnote_number": 76,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 33,
+      "source_line": 17,
+      "original_line": "(h) 77The account shall be monitored and when there is suspicion of money ",
+      "proposed_line": "(h) The account shall be monitored and when there is suspicion of money ",
+      "suspected_footnote_number": 77,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 33,
+      "source_line": 21,
+      "original_line": "(i) 78Foreign remittance shall not be allowed to be credited into the account unless ",
+      "proposed_line": "(i) Foreign remittance shall not be allowed to be credited into the account unless ",
+      "suspected_footnote_number": 78,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 33,
+      "source_line": 32,
+      "original_line": "(c) 80The account shall remain operational initially for a period of twelve months, ",
+      "proposed_line": "(c) The account shall remain operational initially for a period of twelve months, ",
+      "suspected_footnote_number": 80,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 34,
+      "source_line": 29,
+      "original_line": "(a) 86Registration certificate including Udyam Registration Certificate (URC) ",
+      "proposed_line": "(a) Registration certificate including Udyam Registration Certificate (URC) ",
+      "suspected_footnote_number": 86,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 35,
+      "source_line": 6,
+      "original_line": "(d) 87CST/VAT/ GST certificate ",
+      "proposed_line": "(d) CST/VAT/ GST certificate ",
+      "suspected_footnote_number": 87,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 35,
+      "source_line": 29,
+      "original_line": "(c) 89Permanent Account Number of the company  ",
+      "proposed_line": "(c) Permanent Account Number of the company  ",
+      "suspected_footnote_number": 89,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 3,
+      "original_line": "(e) 90Documents, as specified in paragraph 16, relating to beneficial owner, the ",
+      "proposed_line": "(e) Documents, as specified in paragraph 16, relating to beneficial owner, the ",
+      "suspected_footnote_number": 90,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 6,
+      "original_line": "(f) 91the names of the relevant persons holding senior management position; ",
+      "proposed_line": "(f) the names of the relevant persons holding senior management position; ",
+      "suspected_footnote_number": 91,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 8,
+      "original_line": "(g) 92the registered office and the principal place of its business, if it is different. ",
+      "proposed_line": "(g) the registered office and the principal place of its business, if it is different. ",
+      "suspected_footnote_number": 92,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 13,
+      "original_line": "(c) 94Permanent Account Number of the partnership firm  ",
+      "proposed_line": "(c) Permanent Account Number of the partnership firm  ",
+      "suspected_footnote_number": 94,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 14,
+      "original_line": "(d) 95Documents, as specified in paragraph 16, relating to beneficial owner, ",
+      "proposed_line": "(d) Documents, as specified in paragraph 16, relating to beneficial owner, ",
+      "suspected_footnote_number": 95,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 17,
+      "original_line": "(e) 96the names of all the partners and  ",
+      "proposed_line": "(e) the names of all the partners and  ",
+      "suspected_footnote_number": 96,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 18,
+      "original_line": "(f) 97address of the registered office, and the principal place of its business, if it ",
+      "proposed_line": "(f) address of the registered office, and the principal place of its business, if it ",
+      "suspected_footnote_number": 97,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 24,
+      "original_line": "(c) 99Permanent Account Number or Form No.60 of the trust  ",
+      "proposed_line": "(c) Permanent Account Number or Form No.60 of the trust  ",
+      "suspected_footnote_number": 99,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 25,
+      "original_line": "(d) 100Documents, as specified in paragraph 16, relating to beneficial owner, ",
+      "proposed_line": "(d) Documents, as specified in paragraph 16, relating to beneficial owner, ",
+      "suspected_footnote_number": 100,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 28,
+      "original_line": "(e) 101the names of the beneficiaries, trustees, settlor , protector, if any  and ",
+      "proposed_line": "(e) the names of the beneficiaries, trustees, settlor , protector, if any  and ",
+      "suspected_footnote_number": 101,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 37,
+      "source_line": 3,
+      "original_line": "(f) 102the address of the registered office of the trust; and ",
+      "proposed_line": "(f) the address of the registered office of the trust; and ",
+      "suspected_footnote_number": 102,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 37,
+      "source_line": 4,
+      "original_line": "(g) 103list of trustees and documents,  as specified in paragraph 16, for those ",
+      "proposed_line": "(g) list of trustees and documents,  as specified in paragraph 16, for those ",
+      "suspected_footnote_number": 103,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 37,
+      "source_line": 11,
+      "original_line": "(b) 105Permanent Account Number or Form No. 60 of the unincorporated ",
+      "proposed_line": "(b) Permanent Account Number or Form No. 60 of the unincorporated ",
+      "suspected_footnote_number": 105,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 37,
+      "source_line": 14,
+      "original_line": "(d) 106Documents, as specified in paragraph 16, relating to beneficial owner, ",
+      "proposed_line": "(d) Documents, as specified in paragraph 16, relating to beneficial owner, ",
+      "suspected_footnote_number": 106,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 38,
+      "source_line": 12,
+      "original_line": "(a) 109Where the customer or the owner of the controlling interest is (i) an entity ",
+      "proposed_line": "(a) Where the customer or the owner of the controlling interest is (i) an entity ",
+      "suspected_footnote_number": 109,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 49,
+      "source_line": 15,
+      "original_line": "(c) 132make available swiftly, the identification records and transaction data to the ",
+      "proposed_line": "(c) make available swiftly, the identification records and transaction data to the ",
+      "suspected_footnote_number": 132,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 54,
+      "source_line": 11,
+      "original_line": "(a) 139REs shall ensure meticulous compliance with the “Procedure for ",
+      "proposed_line": "(a) REs shall ensure meticulous compliance with the “Procedure for ",
+      "suspected_footnote_number": 139,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 54,
+      "source_line": 24,
+      "original_line": "(d) 140In case of match in the above cases, REs shall immediately inform the ",
+      "proposed_line": "(d) In case of match in the above cases, REs shall immediately inform the ",
+      "suspected_footnote_number": 140,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 55,
+      "source_line": 31,
+      "original_line": "(a) 143FATF Statements circulated by Reserve Bank of India from time to time, and ",
+      "proposed_line": "(a) FATF Statements circulated by Reserve Bank of India from time to time, and ",
+      "suspected_footnote_number": 143,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 59,
+      "source_line": 10,
+      "original_line": "(j) 149For the purpose of establishing an account -based relationship, updation/  ",
+      "proposed_line": "(j) For the purpose of establishing an account -based relationship, updation/  ",
+      "suspected_footnote_number": 149,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 61,
+      "source_line": 16,
+      "original_line": "(b) 153The REs shall, at their option, not issue UCIC to all walk -in/occasional ",
+      "proposed_line": "(b) The REs shall, at their option, not issue UCIC to all walk -in/occasional ",
+      "suspected_footnote_number": 153,
+      "status": "proposed_change_needs_manual_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 68,
+      "source_line": 15,
+      "original_line": "(b)  161transaction details of sale of third- party products and related records shall ",
+      "proposed_line": "(b)  transaction details of sale of third- party products and related records shall ",
+      "suspected_footnote_number": 161,
+      "status": "proposed_change_needs_manual_review"
+    }
+  ]
+}

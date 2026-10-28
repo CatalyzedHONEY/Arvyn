@@ -1,0 +1,579 @@
+{
+  "source_document": "RBI-KYC-MD-2016",
+  "pages_reviewed": 107,
+  "pattern_counts": {
+    "decimal_number": 361,
+    "amendment_footnote": 100,
+    "lettered_parenthesis": 227,
+    "roman_period": 89,
+    "letter_period": 91,
+    "roman_parenthesis": 30
+  },
+  "examples": {
+    "decimal_number": [
+      {
+        "page": 3,
+        "line": 24,
+        "text": "2. Accordingly, in exercise of the powers conferred by sections 35A of the Banking"
+      },
+      {
+        "page": 4,
+        "line": 5,
+        "text": "1. Short Title and Commencement."
+      },
+      {
+        "page": 4,
+        "line": 12,
+        "text": "2. Applicability"
+      },
+      {
+        "page": 4,
+        "line": 33,
+        "text": "3. Definitions"
+      },
+      {
+        "page": 5,
+        "line": 23,
+        "text": "1. 7“Controlling ownership interest” means ownership of/entitlement to more"
+      },
+      {
+        "page": 5,
+        "line": 25,
+        "text": "2. “Control” shall include the right to appoint majority of the directors or to"
+      },
+      {
+        "page": 15,
+        "line": 22,
+        "text": "4. (a) There shall be a Know Your Customer (KYC) policy duly approved by the Board"
+      },
+      {
+        "page": 16,
+        "line": 10,
+        "text": "5. The KYC policy shall include following four key elements:"
+      },
+      {
+        "page": 17,
+        "line": 9,
+        "text": "6. Designated Director:"
+      },
+      {
+        "page": 17,
+        "line": 19,
+        "text": "7. Principal Officer:"
+      }
+    ],
+    "lettered_parenthesis": [
+      {
+        "page": 4,
+        "line": 6,
+        "text": "(a) These Directions shall be called the Reserve Bank of India (Know Your"
+      },
+      {
+        "page": 4,
+        "line": 8,
+        "text": "(b) These directions shall come into effect on the day they are placed on the official"
+      },
+      {
+        "page": 4,
+        "line": 10,
+        "text": "(c) 2The Frequently Asked Questions (FAQs) on KYC may be accessed at the"
+      },
+      {
+        "page": 4,
+        "line": 13,
+        "text": "(a) 3The provisions of these Directions shall apply to every entity regulated by"
+      },
+      {
+        "page": 4,
+        "line": 16,
+        "text": "(b) These directions shall also apply to those branches and majority owned"
+      },
+      {
+        "page": 5,
+        "line": 5,
+        "text": "(a) Terms bearing meaning assigned in terms of Prevention of Money-Laundering"
+      },
+      {
+        "page": 7,
+        "line": 29,
+        "text": "(p) of sub-section (1) of section (2) of the Information Technology Act, 2000"
+      },
+      {
+        "page": 10,
+        "line": 30,
+        "text": "(b) Terms bearing meaning assigned in this Directions, unless the context otherwise"
+      },
+      {
+        "page": 11,
+        "line": 22,
+        "text": "(a) Identification of the customer, verification of their identity using reliable and"
+      },
+      {
+        "page": 11,
+        "line": 25,
+        "text": "(b) Taking reasonable steps to understand the nature of the customer's business,"
+      }
+    ],
+    "roman_parenthesis": [
+      {
+        "page": 17,
+        "line": 31,
+        "text": "(ii) Allocation of responsibility for effective implementation of policies and"
+      },
+      {
+        "page": 18,
+        "line": 3,
+        "text": "(iii) Independent evaluation of the compliance functions of REs’ policies and"
+      },
+      {
+        "page": 18,
+        "line": 5,
+        "text": "(iv) Concurrent/internal audit system to verify the compliance with KYC/AML"
+      },
+      {
+        "page": 24,
+        "line": 15,
+        "text": "(ii) he d ecides to submit his Aadhaar number voluntarily to a bank or any"
+      },
+      {
+        "page": 49,
+        "line": 24,
+        "text": "(ii) the amount of the transaction and the currency in which it was"
+      },
+      {
+        "page": 49,
+        "line": 26,
+        "text": "(iii) the date on which the transaction was conducted; and"
+      },
+      {
+        "page": 49,
+        "line": 27,
+        "text": "(iv) the parties to the transaction."
+      },
+      {
+        "page": 59,
+        "line": 18,
+        "text": "(ii) the KYC record or information retrieved is incomplete or is not as per the"
+      },
+      {
+        "page": 59,
+        "line": 20,
+        "text": "(iii) 150the validity period of downloaded documents has lapsed; or"
+      },
+      {
+        "page": 59,
+        "line": 21,
+        "text": "(iv) the RE considers it necessary in order to verify the identity or address"
+      }
+    ],
+    "roman_period": [
+      {
+        "page": 4,
+        "line": 19,
+        "text": "i. 4where applicable laws and regulations prohibit implementation of these"
+      },
+      {
+        "page": 4,
+        "line": 24,
+        "text": "ii. in case there is a variance in KYC/AML standards prescribed by the"
+      },
+      {
+        "page": 4,
+        "line": 28,
+        "text": "iii. branches/ subsidiaries of foreign incorporated banks may adopt the more"
+      },
+      {
+        "page": 5,
+        "line": 8,
+        "text": "i. 5“Aadhaar number” shall have the meaning assigned to it in clause (a) of section"
+      },
+      {
+        "page": 5,
+        "line": 11,
+        "text": "ii. “Act” and “Rules” means the Prevention of Money -Laundering Act, 2002 and"
+      },
+      {
+        "page": 5,
+        "line": 14,
+        "text": "iii. 6“Authentication”, in the context of Aadhaar authentication, means the process"
+      },
+      {
+        "page": 5,
+        "line": 17,
+        "text": "iv. Beneficial Owner (BO)"
+      },
+      {
+        "page": 7,
+        "line": 3,
+        "text": "vi. “Central KYC Records Registry” (CKYCR) means an entity defined under Rule"
+      },
+      {
+        "page": 7,
+        "line": 6,
+        "text": "vii. “Designated Director\" means a person designated by the RE to ensure overall"
+      },
+      {
+        "page": 7,
+        "line": 23,
+        "text": "viii. 11“Digital KYC” means the capturing live photo of the customer and officially"
+      }
+    ],
+    "letter_period": [
+      {
+        "page": 5,
+        "line": 18,
+        "text": "a. Where the customer is a company , the beneficial owner is the natural"
+      },
+      {
+        "page": 5,
+        "line": 29,
+        "text": "b. 8Where the customer is a partnership firm , the beneficial owner is the"
+      },
+      {
+        "page": 6,
+        "line": 5,
+        "text": "c. Where the cust omer is an unincorporated association or body of"
+      },
+      {
+        "page": 6,
+        "line": 13,
+        "text": "d. 9Where the customer is a trust, the identification of beneficial owner(s) shall"
+      },
+      {
+        "page": 7,
+        "line": 9,
+        "text": "a. the Managing Director or a whole- time Director, duly authorized by the"
+      },
+      {
+        "page": 7,
+        "line": 11,
+        "text": "b. the Managing Partner, if the RE is a partnership firm,"
+      },
+      {
+        "page": 7,
+        "line": 12,
+        "text": "c. the Proprietor, if the RE is a proprietorship concern,"
+      },
+      {
+        "page": 7,
+        "line": 13,
+        "text": "d. the Managing Trustee, if the RE is a trust,"
+      },
+      {
+        "page": 7,
+        "line": 14,
+        "text": "e. a person or individual, as the case may be, who controls and manages the"
+      },
+      {
+        "page": 7,
+        "line": 17,
+        "text": "f. a person who holds the position of senior management or equivalent"
+      }
+    ],
+    "amendment_footnote": [
+      {
+        "page": 3,
+        "line": 35,
+        "text": "1 Amended vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023."
+      },
+      {
+        "page": 4,
+        "line": 35,
+        "text": "2 Amended vide circular DOR.AML.REC. 46/14.01.001/2025-26 dated August 14, 2025."
+      },
+      {
+        "page": 4,
+        "line": 36,
+        "text": "3 Amended vide circular DOR.AML.REC.44/14.01.001/2023-24 dated October 17, 2023."
+      },
+      {
+        "page": 4,
+        "line": 37,
+        "text": "4 Amended vide circular DOR.AML.REC.44/14.01.001/2023-24 dated October 17, 2023."
+      },
+      {
+        "page": 5,
+        "line": 35,
+        "text": "5 Amended vide circular DOR.AML.BC.No.27/14.01.001/2019-20 dated January 9, 2020."
+      },
+      {
+        "page": 5,
+        "line": 36,
+        "text": "6 Amended vide circular DBR.AML.BC.No.39/14.01.001/2018-19 dated May 29, 2019."
+      },
+      {
+        "page": 5,
+        "line": 37,
+        "text": "7 Amended vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023."
+      },
+      {
+        "page": 5,
+        "line": 38,
+        "text": "8 Amended vide circular DOR.AML.REC.44/14.01.001/2023-24 dated October 17, 2023."
+      },
+      {
+        "page": 6,
+        "line": 38,
+        "text": "9 Amended vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023."
+      },
+      {
+        "page": 6,
+        "line": 39,
+        "text": "10 Amended vide circular DOR.AML.BC.No.27/14.01.001/2019-20 dated January 9, 2020."
+      }
+    ]
+  },
+  "unmatched_numbering_examples": [
+    {
+      "page": 8,
+      "line": 3,
+      "text": "xi. 14“Group” – The term “group\" shall have the same meaning assigned to it in"
+    },
+    {
+      "page": 8,
+      "line": 6,
+      "text": "xii. 15“Know Your Client (KYC) Identifier” means the unique number or code"
+    },
+    {
+      "page": 8,
+      "line": 8,
+      "text": "xiii. 16“Non-profit organisations” (NPO) means any entity or organisation ,"
+    },
+    {
+      "page": 8,
+      "line": 14,
+      "text": "xiv. “Officially Valid Document” (OVD) means the passport, the driving licence,"
+    },
+    {
+      "page": 9,
+      "line": 15,
+      "text": "xv. 19“Offline verification” shall have the same meaning as assigned to it in clause"
+    },
+    {
+      "page": 9,
+      "line": 18,
+      "text": "xvi. “Person” has the same meaning assigned in the Act and includes:"
+    },
+    {
+      "page": 9,
+      "line": 29,
+      "text": "xvii. 20Deleted."
+    },
+    {
+      "page": 9,
+      "line": 30,
+      "text": "xviii. 21“Principal Officer” means an officer at the management level nominated by"
+    },
+    {
+      "page": 9,
+      "line": 32,
+      "text": "xix. “Suspicious transaction” means a “transaction” as defined below, including an"
+    },
+    {
+      "page": 10,
+      "line": 15,
+      "text": "xx. 22A ‘Small Account' means a savings account which is opened in terms of sub-"
+    },
+    {
+      "page": 10,
+      "line": 19,
+      "text": "xxi. “Transaction” means a purchase, sale, loan, pledge, gift, transfer, delivery or"
+    },
+    {
+      "page": 12,
+      "line": 10,
+      "text": "xi. 25“On-going Due Diligence” means regular monitoring of transactions in"
+    },
+    {
+      "page": 12,
+      "line": 13,
+      "text": "xii. 26Payable-through accounts: The term payable-through accounts refers to"
+    },
+    {
+      "page": 12,
+      "line": 16,
+      "text": "xiii. “Periodic Updation” means steps taken to ensure that documents, data or"
+    },
+    {
+      "page": 12,
+      "line": 20,
+      "text": "xiv. 27“Regulated Entities” (REs) means"
+    },
+    {
+      "page": 13,
+      "line": 3,
+      "text": "xv. 28Shell Bank” means a bank that has no physical presence in the country in"
+    },
+    {
+      "page": 13,
+      "line": 9,
+      "text": "xvi. 29“Video based Customer Identification Process (V-CIP)”: an alternate method"
+    },
+    {
+      "page": 13,
+      "line": 18,
+      "text": "xvii. 30“Wire transfer” related definitions:"
+    },
+    {
+      "page": 25,
+      "line": 3,
+      "text": "i) Aadhaar number under clause (a) above to a bank or to a RE notified under"
+    },
+    {
+      "page": 25,
+      "line": 11,
+      "text": "ii) proof of possession of Aadhaar under clause (aa) above where offline"
+    },
+    {
+      "page": 25,
+      "line": 13,
+      "text": "iii) an equivalent e- document of any OVD, the RE shall verify the digital"
+    },
+    {
+      "page": 25,
+      "line": 15,
+      "text": "2000) and any rules issues thereunder and take a live photo as specified under"
+    },
+    {
+      "page": 25,
+      "line": 17,
+      "text": "iv) any OVD or proof of possession of Aadhaar number under clause (ab) above"
+    },
+    {
+      "page": 27,
+      "line": 27,
+      "text": "i) CDD in case of new customer on-boarding for individual customers, proprietor"
+    },
+    {
+      "page": 28,
+      "line": 3,
+      "text": "ii) Conversion of existing accounts opened in non- face to face mode using"
+    },
+    {
+      "page": 28,
+      "line": 5,
+      "text": "iii) Updation/ Periodic updation of KYC for eligible customers."
+    },
+    {
+      "page": 28,
+      "line": 8,
+      "text": "i) The RE should have complied with the RBI guidelines on minimum baseline"
+    },
+    {
+      "page": 28,
+      "line": 21,
+      "text": "ii) The RE shall ensure end-to-end encryption of data between customer device"
+    },
+    {
+      "page": 28,
+      "line": 25,
+      "text": "iii) The V -CIP infrastructure / application should be capable of preventing"
+    },
+    {
+      "page": 28,
+      "line": 27,
+      "text": "iv) The video recordings should contain the live GPS co -ordinates (geo-tagging)"
+    },
+    {
+      "page": 28,
+      "line": 31,
+      "text": "v) The application shall have components with face liveness / spoof detection as"
+    },
+    {
+      "page": 29,
+      "line": 5,
+      "text": "vi) Based on experience of detected / attempted / ‘near -miss’ cases of forged"
+    },
+    {
+      "page": 29,
+      "line": 10,
+      "text": "vii) 65The V-CIP infrastructure shall undergo necessary tests such as Vulnerability"
+    },
+    {
+      "page": 29,
+      "line": 17,
+      "text": "viii) The V-CIP application software and relevant APIs / webservices shall also"
+    },
+    {
+      "page": 29,
+      "line": 24,
+      "text": "i) Each RE shall formulate a clear work flow and standard operating procedure"
+    },
+    {
+      "page": 29,
+      "line": 30,
+      "text": "ii) 67Disruption of any sort including pausing of video, reconnecting calls, etc.,"
+    },
+    {
+      "page": 30,
+      "line": 3,
+      "text": "iii) The sequence and/or type of questions, including those indicating the liveness"
+    },
+    {
+      "page": 30,
+      "line": 6,
+      "text": "iv) Any prompting observed at end of customer shall lead to rejection of the"
+    },
+    {
+      "page": 30,
+      "line": 8,
+      "text": "v) The fact of the V -CIP customer being an existing or new customer, or if it"
+    },
+    {
+      "page": 30,
+      "line": 11,
+      "text": "vi) The authorised official of the RE performing the V-CIP shall record audio-video"
+    },
+    {
+      "page": 30,
+      "line": 14,
+      "text": "a) OTP based Aadhaar e-KYC authentication"
+    },
+    {
+      "page": 30,
+      "line": 15,
+      "text": "b) Offline Verification of Aadhaar for identification"
+    },
+    {
+      "page": 30,
+      "line": 16,
+      "text": "c) KYC records downloaded from CKYCR, in accordance with p aragraph"
+    },
+    {
+      "page": 30,
+      "line": 18,
+      "text": "d) Equivalent e-document of Officially Valid Documents (OVDs) including"
+    },
+    {
+      "page": 31,
+      "line": 3,
+      "text": "vii) If the address of the customer is different from that indicated in the OVD,"
+    },
+    {
+      "page": 31,
+      "line": 8,
+      "text": "viii) RE shall capture a clear image of PAN card to be displayed by the customer"
+    },
+    {
+      "page": 31,
+      "line": 12,
+      "text": "ix) Use of printed copy of equivalent e-document including e-PAN is not valid for"
+    },
+    {
+      "page": 31,
+      "line": 14,
+      "text": "x) The authorised official of the RE shall ensure that photograph of the customer"
+    },
+    {
+      "page": 31,
+      "line": 18,
+      "text": "xi) Assisted V -CIP shall be permissible when banks take help of Business"
+    },
+    {
+      "page": 31,
+      "line": 23,
+      "text": "xii) All accounts opened through V-CIP shall be made operational only after being"
+    }
+  ],
+  "notice": "Pattern counts are diagnostic only. They do not establish clause boundaries or identify verified compliance requirements."
+}

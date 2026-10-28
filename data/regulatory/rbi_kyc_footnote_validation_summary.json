@@ -1,0 +1,16 @@
+{
+  "source_document": "RBI-KYC-MD-2016",
+  "pages_processed": 107,
+  "audit_candidate_count": 45,
+  "preview_candidate_count": 45,
+  "manual_review_record_count": 45,
+  "batch_review_record_count": 45,
+  "unique_candidate_locations": 45,
+  "original_lines_matching_extracted_source": 45,
+  "visually_supported_user_reported": 45,
+  "pending_visual_review": 0,
+  "independently_verified_corrections": 0,
+  "automatic_corrections_applied": 0,
+  "original_source_text_modified": false,
+  "notice": "Evidence summary only. Visual observations are user-reported. Candidates are not independently verified regulatory corrections. Original extracted text remains unchanged."
+}

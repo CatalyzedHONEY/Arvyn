@@ -1,0 +1,413 @@
+{
+  "source_document": "RBI-KYC-MD-2016",
+  "pages_reviewed": 107,
+  "suspected_attached_numbers": 45,
+  "notice": "Audit only. No source text was modified. Matching a footnote number is evidence for review, not proof that removing it is safe.",
+  "records": [
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 4,
+      "source_line": 10,
+      "original_text": "(c) 2The Frequently Asked Questions (FAQs) on KYC may be accessed at the",
+      "suspected_marker": 2,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 4,
+      "source_line": 13,
+      "original_text": "(a) 3The provisions of these Directions shall apply to every entity regulated by",
+      "suspected_marker": 3,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 17,
+      "source_line": 15,
+      "original_text": "(c) 36Further, the name, designation, address and contact details of the",
+      "suspected_marker": 36,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 17,
+      "source_line": 25,
+      "original_text": "(c) 37Further, the name, designation, address and contact details of the Principal",
+      "suspected_marker": 37,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 9,
+      "original_text": "(b) 38No account is opened where the RE is unable to apply appropriate CDD",
+      "suspected_marker": 38,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 18,
+      "original_text": "(e) 39Additional information, where such information requirement has not been",
+      "suspected_marker": 39,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 21,
+      "original_text": "(f) 40REs shall apply the CDD procedure at the UCIC level. Thus, if an existing",
+      "suspected_marker": 40,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 29,
+      "original_text": "(i) 41Suitable system is put in place to ensure that the identity of the customer does",
+      "suspected_marker": 41,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 19,
+      "source_line": 32,
+      "original_text": "(j) 42Where Permanent Account Number (PAN) is obtained, the same shall be",
+      "suspected_marker": 42,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 20,
+      "source_line": 3,
+      "original_text": "(k) 43Where an equivalent e- document is obtained from the customer, RE shall",
+      "suspected_marker": 43,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 20,
+      "source_line": 6,
+      "original_text": "(l) 44Where Goods and Services Tax (GST) details are available, the GST number",
+      "suspected_marker": 44,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 21,
+      "source_line": 9,
+      "original_text": "(b) 47Broad principles may be laid down by the REs for risk -categorisation of",
+      "suspected_marker": 47,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 21,
+      "source_line": 11,
+      "original_text": "(c) 48Risk categorisation shall be undertaken based on parameters such as",
+      "suspected_marker": 48,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 21,
+      "source_line": 20,
+      "original_text": "(d) 49The risk categorisation of a customer and the specific reasons for such",
+      "suspected_marker": 49,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 22,
+      "source_line": 7,
+      "original_text": "(b) 51Carrying out any international money transfer operations for a person who is not",
+      "suspected_marker": 51,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 22,
+      "source_line": 29,
+      "original_text": "(a) 53Records or the information of the customer due diligence carried out by the",
+      "suspected_marker": 53,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 33,
+      "source_line": 14,
+      "original_text": "(g) 76Notwithstanding anything contained in clauses (e) and (f) above, the small",
+      "suspected_marker": 76,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 33,
+      "source_line": 17,
+      "original_text": "(h) 77The account shall be monitored and when there is suspicion of money",
+      "suspected_marker": 77,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 33,
+      "source_line": 21,
+      "original_text": "(i) 78Foreign remittance shall not be allowed to be credited into the account unless",
+      "suspected_marker": 78,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 33,
+      "source_line": 32,
+      "original_text": "(c) 80The account shall remain operational initially for a period of twelve months,",
+      "suspected_marker": 80,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 34,
+      "source_line": 29,
+      "original_text": "(a) 86Registration certificate including Udyam Registration Certificate (URC)",
+      "suspected_marker": 86,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 35,
+      "source_line": 6,
+      "original_text": "(d) 87CST/VAT/ GST certificate",
+      "suspected_marker": 87,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 35,
+      "source_line": 29,
+      "original_text": "(c) 89Permanent Account Number of the company",
+      "suspected_marker": 89,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 3,
+      "original_text": "(e) 90Documents, as specified in paragraph 16, relating to beneficial owner, the",
+      "suspected_marker": 90,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 6,
+      "original_text": "(f) 91the names of the relevant persons holding senior management position;",
+      "suspected_marker": 91,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 8,
+      "original_text": "(g) 92the registered office and the principal place of its business, if it is different.",
+      "suspected_marker": 92,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 13,
+      "original_text": "(c) 94Permanent Account Number of the partnership firm",
+      "suspected_marker": 94,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 14,
+      "original_text": "(d) 95Documents, as specified in paragraph 16, relating to beneficial owner,",
+      "suspected_marker": 95,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 17,
+      "original_text": "(e) 96the names of all the partners and",
+      "suspected_marker": 96,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 18,
+      "original_text": "(f) 97address of the registered office, and the principal place of its business, if it",
+      "suspected_marker": 97,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 24,
+      "original_text": "(c) 99Permanent Account Number or Form No.60 of the trust",
+      "suspected_marker": 99,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 25,
+      "original_text": "(d) 100Documents, as specified in paragraph 16, relating to beneficial owner,",
+      "suspected_marker": 100,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 36,
+      "source_line": 28,
+      "original_text": "(e) 101the names of the beneficiaries, trustees, settlor , protector, if any  and",
+      "suspected_marker": 101,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 37,
+      "source_line": 3,
+      "original_text": "(f) 102the address of the registered office of the trust; and",
+      "suspected_marker": 102,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 37,
+      "source_line": 4,
+      "original_text": "(g) 103list of trustees and documents,  as specified in paragraph 16, for those",
+      "suspected_marker": 103,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 37,
+      "source_line": 11,
+      "original_text": "(b) 105Permanent Account Number or Form No. 60 of the unincorporated",
+      "suspected_marker": 105,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 37,
+      "source_line": 14,
+      "original_text": "(d) 106Documents, as specified in paragraph 16, relating to beneficial owner,",
+      "suspected_marker": 106,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 38,
+      "source_line": 12,
+      "original_text": "(a) 109Where the customer or the owner of the controlling interest is (i) an entity",
+      "suspected_marker": 109,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 49,
+      "source_line": 15,
+      "original_text": "(c) 132make available swiftly, the identification records and transaction data to the",
+      "suspected_marker": 132,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 54,
+      "source_line": 11,
+      "original_text": "(a) 139REs shall ensure meticulous compliance with the “Procedure for",
+      "suspected_marker": 139,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 54,
+      "source_line": 24,
+      "original_text": "(d) 140In case of match in the above cases, REs shall immediately inform the",
+      "suspected_marker": 140,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 55,
+      "source_line": 31,
+      "original_text": "(a) 143FATF Statements circulated by Reserve Bank of India from time to time, and",
+      "suspected_marker": 143,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 59,
+      "source_line": 10,
+      "original_text": "(j) 149For the purpose of establishing an account -based relationship, updation/",
+      "suspected_marker": 149,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 61,
+      "source_line": 16,
+      "original_text": "(b) 153The REs shall, at their option, not issue UCIC to all walk -in/occasional",
+      "suspected_marker": 153,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    },
+    {
+      "source_document": "RBI-KYC-MD-2016",
+      "source_page": 68,
+      "source_line": 15,
+      "original_text": "(b)  161transaction details of sale of third- party products and related records shall",
+      "suspected_marker": 161,
+      "marker_matches_page_footnote": true,
+      "extraction_status": "likely_footnote_needs_review"
+    }
+  ]
+}

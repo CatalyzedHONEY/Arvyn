@@ -1,0 +1,1805 @@
+Source: RBI-KYC-MD-2016
+Page: 3
+Clause number: 2
+Text: Accordingly, in exercise of the powers conferred by sections 35A of the Banking Regulation Act, 1949, the Banking Regulation Act (AACS), 1949, read with section 56 of the Act ibid, sections 45JA, 45K and 45L of the Reserve Bank of India Act, 1934 , section 10 (2) read with section 18 of Payment and Settlement Systems Act 2007 (Act 51 of 2007), section 11(1) of the Foreign Exchange Management Act, 1999, Rule 9(14) of Prevention of Money -Laundering (Maintenance of Records) Rules, 2005 and all other laws enabling the Reserve Bank in this regard, the Reserve Bank of India being satisfied that it is necessary and expedient in the public interest to do so, hereby issues the Directions hereinafter specified.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 4
+Clause number: 1
+Text: Short Title and Commencement. (a) These Directions shall be called the Reserve Bank of India (Know Your Customer (KYC)) Directions, 2016. (b) These directions shall come into effect on the day they are placed on the official website of the Reserve Bank of India. (c) 2The Frequently Asked Questions (FAQs) on KYC may be accessed at the following link Reserve Bank of India - Frequently Asked Questions (rbi.org.in).
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 4
+Clause number: 2
+Text: Applicability (a) 3The provisions of these Directions shall apply to every entity regulated by Reserve Bank of India, more specifically as defined in 3 (b) (xiv) below, except where specifically mentioned otherwise. (b) These directions shall also apply to  those branches and majority owned subsidiaries of the REs which are located abroad, to the extent they are not contradictory to the local laws in the host country, provided that: i. 4where applicable laws and regulations prohibit implementation of these guidelines, the same shall be brought to the notice of the Reserve Bank of India. RBI may advise further necessary action by the RE including application of additional measures to be taken by the RE to manage the ML/TF risks. ii. in case there is  a variance in KYC/AML standards prescribed by the Reserve Bank of India and the host country regulators, branches/ subsidiaries of REs are required to adopt the more stringent regulation of the two. iii. branches/ subsidiaries of foreign incorporated banks may adopt the more stringent regulation of the two i.e. , standards prescribed by the Reserve Bank of India and their home country regulators. Provided that this rule shall not apply to ‘small accounts’ referred to in paragraph 23 of Chapter VI.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 4
+Clause number: 3
+Text: Definitions
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 5
+Clause number: 1
+Text: 7“Controlling ownership interest” means ownership of/entitlement to more than 10 percent of the shares or capital or profits of the company.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 5
+Clause number: 2
+Text: “Control” shall include the right to appoint majority of the directors or to control the management or policy decisions including by virtue of their shareholding or management rights or shareholders agreements or voting agreements. b. 8Where the customer is a partnership firm , the beneficial owner is the natural person(s), who, whether acting alone or together, or through one or more juridical person, has/have ownership of/entitlement to more than 10 percent of capital or profits of the partnership or who exercises control through other means.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 15
+Clause number: 4
+Text: (a) There shall be a Know Your Customer (KYC) policy duly approved by the Board of Directors of REs or any committee of the Board to which power has been delegated. 32(b) In terms of PML Rules, groups are required to implement group-wide policies for the purpose of discharging obligations under the provisions of Chapter IV of the PML Act, 2002. (15 of 2003).  Accordingly, every RE which is part of a group, shall implement group- wide programmes against money laundering and t error financing, including group- wide policies for sharing information required for the purposes of client due diligence and money laundering and terror finance risk management and such programmes shall include adequate safeguards on the confidentiality and use of information exchanged, including safeguards to prevent tipping-off. 31  Inserted vide circular DBR.AML.BC.No.39/14.01.001/2018-19 dated May 29, 2019.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 16
+Clause number: 5
+Text: The KYC policy shall include following four key elements: (a) Customer Acceptance Policy; (b) Risk Management; (c) Customer Identification Procedures (CIP); and (d) Monitoring of Transactions 345A. Money Laundering and Terrorist Financing Risk Assessment by REs: (a) REs shall carry out ‘Money Laundering (ML) and Terrorist Financing (TF) Risk Assessment’ exercise periodically to identify, assess and take effective measures to mitigate its money laundering and terrorist financing risk for clients, countries or geographic areas, products, services, transactions or delivery channels, etc. The assessment process should consider all the relevant risk factors before determining the level of overall risk and the appropriate level and type of mitigation to be applied. While preparing the internal risk assessment, REs shall take cognizance of the overall sector -specific vulnerabilities, if any, that the regulator/supervisor may share with REs from time to time. (b) The risk assessment by the RE shall be properly documented and be proportionate to the nature, size, geographical presence, complexity of activities/structure, etc. of the RE. Further, the periodicity of risk assessment exercise shall be determined by the Board or any committee of the Board of the RE to which power in this regard has been delegated, in alignment with the outcome of the risk assessment exercise. However, it should be reviewed at least annually. (c) The outcome of the exercise shall be put up to the Board or  any committee of the Board to which power in this regard has been delegated, and should be available to competent authorities and self-regulating bodies. 33  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 17
+Clause number: 6
+Text: Designated Director: (a) A “Designated Director” means a person designated by the RE to ensure overall compliance with the obligations imposed under Chapter IV of the PML Act and the Rules and shall be nominated by the Board. (b) The name, designation and address of the Designated Director shall be communicated to the FIU-IND. (c) 36Further, the name, designation, address and contact details of the Designated Director shall also be communicated to the RBI. (d) In no case, the Principal Officer shall be nominated as the 'Designated Director'.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 17
+Clause number: 7
+Text: Principal Officer: (a) The Principal Officer shall be responsible for ensuring compliance, monitoring transactions, and sharing and reporting information as required under the law/regulations. (b) The name, designation and address of the Principal Officer shall be communicated to the FIU-IND. (c) 37Further, the name, designation, address and contact details of the Principal Officer shall also be communicated to the RBI.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 17
+Clause number: 8
+Text: Compliance of  KYC policy (a) REs shall ensure compliance with KYC Policy through: (i) Specifying as to who constitute ‘Senior Management’ for the purpose of KYC compliance. (ii) Allocation of responsibility for effective implementation of policies and procedures. 35  Inserted vide circular DOR.AML.REC.44/14.01.001/2023-24 dated October 17, 2023. 36  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023. 37  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 19
+Clause number: 9
+Text: REs shall frame a Customer Acceptance Policy.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 19
+Clause number: 10
+Text: Without prejudice to the generality of the aspect that Customer Acceptance Policy may contain, REs shall ensure that: (a) No account is opened in anonymous or fictitious/benami name. (b) 38No account is opened where the RE is unable to apply appropriate CDD measures, either due to non- cooperation of the customer or non -reliability of the documents/information furnished by the customer. The RE shall consider filing an STR, if necessary, when it is unable to comply with the relevant CDD measures in relation to the customer. (c) No transaction or account -based relationship is undertaken without following the CDD procedure. (d) The mandatory information to be sought for KYC purpose while opening an account and during the periodic updation, is specified. (e) 39Additional information, where such information requirement has not been specified in the internal KYC Policy of the RE,  is obtained with the explicit consent of the customer. (f) 40REs shall apply the CDD procedure at the UCIC level. Thus, if an existing KYC compliant customer of a RE desires to open another account or avail any other product or service from the same RE, there shall be no need for a fresh CDD exercise as far as identification of the customer is concerned. (g) CDD Procedure is followed for all the joint account holders, while openi ng a joint account. (h) Circumstances in which, a customer is permitted to act on behalf of another person/entity, is clearly spelt out. (i) 41Suitable system is put in place to ensure that the identity of the customer does not match with any person or entity, whose name appears in the sanctions lists indicated in Chapter IX of this MD. (j) 42Where Permanent Account Number (PAN) is obtained, the same shall be verified from the verification facility of the issuing authority. 42  Inserted vide circular DOR.AML.BC.No.27/14.01.001/2019-20 dated January 9, 2020.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 20
+Clause number: 11
+Text: Customer Acceptance Policy shall not result in denial of banking/financial facility to members of the general public, especially those, who are financially or socially disadvantaged, 45including the Persons with Disabilities (PwDs). No application for onboarding or periodic updation of KYC shall be rejected without application of mind. Reason(s) of rejection shall be duly recorded by the officer concerned. 4611A. Where RE forms a suspicion of money laundering or terrorist financing, and it reasonably believes that performing the CDD process will tip-off the customer, it shall not pursue the CDD process, and instead file an STR with FIU-IND. 43  Inserted vide circular DOR.AML.BC.No.27/14.01.001/2019-20 dated January 9, 2020. 44  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023. 46  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 21
+Clause number: 12
+Text: For Risk Management, REs shall have a risk -based approach which includes the following. (a) Customers shall be categorised as low, medium and high-risk category, based on the assessment and risk perception of the RE. (b) 47Broad principles may be laid down by the REs for risk -categorisation of customers. (c) 48Risk categorisation shall be undertaken based on parameters such as customer’s identity, social/financial status, nature of business activity, and information about the customer’s business and their location, geographical risk covering customers as well as transactions,  type of products/services offered, delivery channel used for delivery of products/services, types of transaction undertaken – cash, cheque/monetary instruments, wire transfers, forex transactions, etc. While considering customer’s identity, the ability to confirm identity documents through online or other services offered by issuing authorities may also be factored in. (d) 49The risk categorisation of a customer and the specific reasons for such categorisation shall be kept confidential and shall not be revealed to the customer to avoid tipping off the customer. Provided that various other information collected from different categories of customers relating to the perceived risk, is non- intrusive and the same is specified in the KYC policy. 50Explanation: FATF Public Statement, the reports and guidance notes on KYC/AML issued by the Indian Banks Association (IBA), and other agencies, etc., may also be used in risk assessment. 47  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023. 49  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 22
+Clause number: 13
+Text: REs shall undertake identification of customers in the following cases: (a) Commencement of an account-based relationship with the customer. (b) 51Carrying out any international money transfer operations for a person who is not an account holder of the RE. (c) When there is a doubt about the authentic ity or adequacy of the customer identification data it has obtained. (d) Selling third party products as agents, selling their own products, payment of dues of credit cards/sale and reloading of prepaid/travel cards and any other product for more than rupees fifty thousand. (e) Carrying out transactions for a non -account-based customer, that is a walk -in customer, where the amount involved is equal to or exceeds rupees fifty thousand, whether conducted as a single transaction or several transactions that appear to be connected. (f) When a RE has reason to believe that a customer (account- based or walk-in) is intentionally structuring a transaction into a series of transactions below the threshold of rupees fifty thousand. (g) REs shall ensure that introduction is not to be sought while opening accounts.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 22
+Clause number: 14
+Text: For the purpose of verifying the identity of customers at the time of commencement of an account -based relationship 52or while carrying out occasional transaction of an amount equal to or exceeding rupees fifty thousand, whether conducted as a single transaction or several transactions that appear to be connected, or any international money transfer operations , REs, shall at their option, rely on customer due diligence done by a third party, subject to the following conditions: (a) 53Records or the information of the customer due diligence carried out by the third party is obtained immediately from the third party or from the Central KYC Records Registry. (b)  Adequate steps are taken by REs to satisfy themselves that copies of identification data and other relevant documentation relating to the customer
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 24
+Clause number: 15
+Text: 54Deleted
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 24
+Clause number: 16
+Text: 55For undertaking CDD, REs shall obtain the following from an individual while establishing an account-based relationship or while dealing with the individual who is a beneficial owner, authorised signatory or the power of attorney holder related to any legal entity: (a) the Aadhaar number where, (i) he is desirous of receiving any benefit or subsidy under any scheme notified under section 7 of the Aadhaar (Targeted Delivery of Financial and Other subsidies, Benefits and Services) Act, 2016 (18 of 2016); or (ii) he d ecides to submit his Aadhaar number voluntarily to a bank or any RE notified under first proviso to sub- section (1) of section 11A of the PML Act; or (aa) the proof of possession of Aadhaar number where offline verification can be carried out; or (ab) th e proof of possession of Aadhaar number where offline verification cannot be carried out or any OVD or the equivalent e- document thereof containing the details of his identity and address; or 56(ac) the KYC Identifier with an explicit consent to download records from CKYCR; and (b) the Permanent Account Number or the equivalent e- document thereof or Form No. 60 as defined in Income-tax Rules, 1962; and (c) such other documents including in respect of the nature of business and financial status of the customer, or the equivalent e-documents thereof as may be required by the RE: Provided that where the customer has submitted, 54  Deleted vide circular DBR.AML.BC.No.39/14.01.001/2018-19 dated May 29, 2019. 56  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 26
+Clause number: 17
+Text: Accounts opened using Aadhaar OTP based e-KYC, in non-face-to-face mode, are subject to the following conditions: i. There must be a specific consent from the customer for authentication through OTP. ii. 59As a risk -mitigating measure for such accounts, REs shall ensure that transaction alerts, OTP, etc., are sent only to the mobile number of the customer registered with Aadhaar. REs shall have a board approved policy delineating a robust process of due diligence for dealing with requests for change of mobile number in such accounts. iii. T he aggregate balance of all the deposit accounts of the customer shall not exceed rupees one lakh. In case, the balance exceeds the threshold, the account shall cease to be operational, till CDD as mentioned at (v i) below is complete. 59  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 27
+Clause number: 18
+Text: 62REs may undertake V-CIP to carry out: i) CDD in case of new customer on-boarding for individual customers, proprietor in case of proprietorship firm, authorised signatories and Beneficial Owners (BOs) in case of Legal Entity (LE) customers. 63Provided that in case of CDD of a proprietorship firm, REs shall also obtain the equivalent e- document of the activity proofs with respect to the proprietorship firm, as mentioned in p aragraph 28 and paragraph 29, apart from undertaking CDD of the proprietor.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 32
+Clause number: 19
+Text: 70Deleted
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 32
+Clause number: 20
+Text: 71Deleted
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 32
+Clause number: 21
+Text: 72Deleted
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 32
+Clause number: 22
+Text: Deleted
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 32
+Clause number: 23
+Text: 73Notwithstanding anything contained in paragraph 16 and as an alternative thereto, in case an individual  who desires to open a bank account, banks shall open a ‘Small Account’, which entails the following limitations: i. the aggregate of all credits in a financial year does not exceed rupees one lakh; ii. the aggregate of all withdrawals and transfers in a month does not exceed rupees ten thousand; and iii. the balance at any point of time does not exceed rupees fifty thousand. 74Provided, that this limit on balance shall not be considered while making deposits through Government grants, welfare benefits and payment against procurements. Further, small accounts are subject to the following conditions: (a) The bank shall obtain a self-attested photograph from the customer. (b) The designated officer of the bank certifies under his signature that the person opening the account has affixed his signature or thumb impression in his presence. 75Provided that where the individual is a prisoner in a jail, the signature or thumb print shall be affixed in presence of the officer in-charge of the jail and the said officer shall certify the same under his signature and the account shall remain operational on annual submission of certificate of proof of address issued by the officer in-charge of the jail. 70 Deleted vide amendment dated April 20, 2018. Deleted portion read as: In case the person who proposes to open an account does not have an OVD as ‘proof of address’, such person shall provide OVD of the relative as provided at sub- section 77 of section 2 of the Companies Act, 2013, read with Rule 4 of Companies (Specification of definitions details) Rules, 2014, with whom the person is staying, as the ‘proof of address’ Explanation: A declaration from the relative that the said person is a relative and is staying with him/her shall be obtained. 71 Deleted vide amendment  dated April 20, 2018. Deleted portion read as: “In cases where a customer categorised as ‘low risk’, expresses inability to complete the documentation requirements on account of any reason that the REs consider to be genuine, and where it is essential not to interrupt the normal conduct of business, REs shall, at their option, complete the verification of identity of the customer within a period of six months from the date of establishment of the relationship.” 72  Deleted vide amendment dated April 20, 2018. Deleted portion read as:  In respect of customers who are categorised as ‘low risk’ and are not able to produce any of the OVDs mentioned at paragraph 3(a)(vi) of Chapter I and where ‘simplified procedure’ is applied, REs shall, accept any one document from each of the two additional sets of documents listed under the two provisos of sub-Rule 2(1)(d). Explanation: D uring the periodic review, if the ‘low risk’ category customer for whom simplified procedure is applied, is re-categorised as ‘moderate or ‘’high’ risk category, then REs shall obtain one of the six OVDs listed at paragraph 3(a)(vi) of these Directions for  proof of identity and proof of address immediately. In the event such a customer fails to submit such an OVD, REs shall initiate action as envisaged in paragraph 39 of these Directions . 74 Inserted vide Gazette Notification G.S.R. 1038(E) regarding PML Third amendment Rules dated August 21, 2017. 75  Inserted vide Gazette Notification G.S.R. 381(E) dated May 28, 2019.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 33
+Clause number: 24
+Text: 79Simplified procedure for opening accounts by Non- Banking Finance Companies (NBFCs): In case a person who desires to open an account is not able to produce documents, as specified in paragraph 16, NBFCs may at their discretion open accounts subject to the following conditions: (a) The NBFC shall obtain a self-attested photograph from the customer. (b) The designated officer of the NBFC certifies under his signature that the person opening the account has affixed his signature or thumb impression in his presence. (c) 80The account shall remain operational initially for a period of twelve months, within which CDD as per paragraph 16 or paragraph 18 shall be carried out. 76  Inserted vide circular DOR.AML.BC.No.66/14.01.001/2019-20 dated April 20, 2020.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 34
+Clause number: 25
+Text: 82Deleted.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 34
+Clause number: 26
+Text: 83KYC verification once done by one branch/office of the RE shall be valid for transfer of the account to any other branch/office of the same RE, provided full KYC verification has already been done for the concerned account and the same is not due for periodic updation. Part II - CDD Measures for Sole Proprietary firms
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 34
+Clause number: 27
+Text: 84For opening an account in the name of a sole proprietary firm, CDD of the individual (proprietor) shall be carried out.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 34
+Clause number: 28
+Text: 85In addition to the above, any two of the following documents or the equivalent e- documents there of as a proof of business/ activity in the name of the proprietary firm shall also be obtained: (a) 86Registration certificate including Udyam Registration Certificate (URC) issued by the Government 82  Deleted vide amendment dated April 20, 2018 and shifted to paragraph 10. Deleted/shifted portion read as: “If an existing KYC compliant customer of a RE desires to open another account with the same RE, there shall be no need for a fresh CDD exercise.” 83 Amended vide Gazette Notification G.S.R. 538(E) regarding PML Second amendment Rules dated June 1, 2017. Deleted portion of paragraph 26 is as follows: “and a self-declaration from the account holder about his/her current address is obtained in such cases.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 35
+Clause number: 29
+Text: In cases where the REs are satisfied that it is not possible to furnish two such documents, REs may, at their discretion, accept only one of those documents as proof of business/activity. Provided REs undertake contact point verification and collect such other information and clarification as would be required to establish the existence of such firm, and shall confirm and satisfy itself that the business activity has been verified from the address of the proprietary concern. Part III- CDD Measures for Legal Entities
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 35
+Clause number: 30
+Text: 88For opening an account of a company , certified copies of each of the following documents or the equivalent e-documents thereof shall be obtained: (a) Certificate of incorporation (b) Memorandum and Articles of Association (c) 89Permanent Account Number of the company (d) A resolution from the Board of Directors and power of attorney granted to its managers, officers or employees to transact on its behalf 89  Inserted vide circular DBR.AML.BC.No.39/14.01.001/2018-19 dated May 29, 2019.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 36
+Clause number: 31
+Text: 93For opening an account of a partnership firm , the certified copies of each of the following documents or the equivalent e- documents thereof shall be obtained: (a) Registration certificate (b) Partnership deed (c) 94Permanent Account Number of the partnership firm (d) 95Documents, as specified in paragraph 16, relating to beneficial owner, managers, officers or employees, as the case may be, holding an attorney to transact on its behalf (e) 96the names of all the partners and (f) 97address of the registered office, and the principal place of its business, if it is different.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 36
+Clause number: 32
+Text: 98For opening an account of  a trust , certified copies of each of the following documents or the equivalent e-documents thereof shall be obtained: (a) Registration certificate (b) Trust deed (c) 99Permanent Account Number or Form No.60 of the trust (d) 100Documents, as specified in paragraph 16, relating to beneficial owner, managers, officers or employees, as the case may be, holding an attorney to transact on its behalf (e) 101the names of the beneficiaries, trustees, settlor , protector, if any  and authors of the trust 91 Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023. 92  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023. 94  Inserted vide circular DBR.AML.BC.No.39/14.01.001/2018-19 dated May 29, 2019. 96  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023. 97  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023. 99  Inserted vide circular DBR.AML.BC.No.39/14.01.001/2018-19 dated May 29, 2019.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 38
+Clause number: 34
+Text: For opening an account of a Legal Person who is not a natural person, the beneficial owner(s) shall be identified and all reasonable steps in terms of sub- rule (3) of Rule 9 of the Rules to verify his/her identity shall be undertaken keeping in view the following: (a) 109Where the customer or the owner of the controlling interest is (i) an entity listed on a stock exchange in India, or (ii) it is an entity resident in jurisdictions notified by the Central Government and listed on stock exchanges in such jurisdictions, or (iii) it is a subsidiary of such listed entities; it is not necessary to identify and verify the identity of any shareholder or beneficial owner of such entities. (b) In cases of trust/nominee or fiduciary accounts whether the customer is acting on behalf of another person as trustee/nominee or any other intermediary is determined. In such cases, satisfactory evidence of the identity of the intermediaries and of the persons on whose behalf they are acting, as also details of the nature of the trust or other arrangements in place shall be obtained. Part V - On-going Due Diligence
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 38
+Clause number: 35
+Text: 110REs shall undertake on- going due diligence of customers to ensure that their transactions are consistent with their knowledge about the customers, customers’ business and risk profile, the source of funds / wealth.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 38
+Clause number: 36
+Text: Without prejudice to the generality of factors that call for close monitoring following types of transactions shall necessarily be monitored: (a) Large and complex transactions including RTGS transactions, and those with unusual patterns, inconsistent with the normal and expected activity
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 39
+Clause number: 37
+Text: The extent of monitoring shall be aligned with the risk category of the customer. (a) A system of periodic review of risk categorisation of accounts, with such periodicity being at least once in six months, and the need for applying enhanced due diligence measures shall be put in place. (b) The transactions in accounts of marketing firms, especially accounts of Multi-level Marketing (MLM) Companies shall be closely monitored. Explanation: High risk accounts have to be subjected to more intensified monitoring. Explanation: Cases where a large number of cheque books are sought by the company and/or multiple small deposits (generally in cash) across the country in one bank account and/or where a large number of cheques are issued bearing similar amounts/dates, shall be immediately reported to Reserve Bank of India and other appropriate authorities such as FIU-IND.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 39
+Clause number: 38
+Text: 112Updation / Periodic Updation  of KYC REs shall adopt a risk -based approach for periodic updation of KYC  ensuring that the information or data collected under CDD is kept up-to-date and relevant, particularly where there is high risk. However, periodic updation shall be carried out at least once in every two years for high- risk customers, once in every eight years for medium risk customers and once in every ten years for low -risk customers from the date of opening of the account / last KYC updation. Policy in this regard shall be documented as part of REs’ internal KYC policy duly 111  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 44
+Clause number: 39
+Text: 125In case of existing customers, RE shall obtain the Permanent Account Number or equivalent e-document thereof or Form No. 60, by such date as may be notified by the Central Government, failing which RE shall temporarily cease operations in the account till the time the Permanent Account Number or equivalent e-documents thereof or Form No. 60 is submitted by the customer. Provided that before temporarily ceasing operations for an account, the RE shall give the customer an accessible notice and a reasonable opportunity to be heard. Further, RE shall include, in its internal policy, appropriate relaxation(s) for continued operation of accounts for customers who are unable to provide Permanent Account Number or equivalent e- document thereof or Form No. 60 owing to injury, illness or infirmity on account of old age or otherwise, and such like causes. Such accounts shall, however, be subject to enhanced monitoring. Provided further that if a customer having an existing account -based relationship with a RE gives in writing to the RE that he does not want to submit his Permanent Account Number or equivalent e-document thereof or Form No.60, RE shall close the account and all obligations due in relation to the account shall be appropriately settled after establishing the identity of the customer by obtaining the identification documents as applicable to the customer. Explanation – For the purpose of this paragraph, “temporary ceasing of operations” in relation an account shall mean the temporary suspension of all transactions or activities in relation to that account by the RE till such time the customer complies with the provisions of this paragraph. In case of asset accounts such as loan accounts, for the purpose of ceasing the operation in the account, only credits shall be allowed.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 45
+Clause number: 40
+Text: 126Enhanced Due Diligence (EDD) for non- face-to-face customer onboarding (other than customer onboarding in terms of paragraph 17): Non-face-to-face onboarding facilitates the REs to establish relationship with the customer without meeting the customer physically or through V -CIP. Such non-face-to-face modes for the purpose of this paragraph includes use of digital channels such as CKYCR, DigiLocker, equivalent e- document, etc., and non- digital modes such as obtaining copy of OVD certified by additional certifying authorities as allowed for NRIs and PIOs. Following EDD measures shall be undertaken by REs for non- face-to-face customer onboarding (other than customer onboarding in terms of paragraph 17): a) In case RE has introduced the process of V -CIP, the same shall be provided as the first option to the customer for remote onboarding. It is reiterated that processes complying with prescribed standards and procedures for V -CIP shall be treated on par with face-to-face CIP for the purpose of this Master Direction. b) In order to prevent frauds, alternate mobile numbers shall not be linked post CDD with such accounts for transaction OTP, transaction updates, etc. Transactions shall be permitted only from the mobile number used for account opening. RE shall have a Board approved policy delineating a robust process of due diligence for dealing with requests for change of registered mobile number. c) Apart from obtaining the current address proof, RE shall verify the current address through positive confirmation before allowing operations in the account. Positive confirmation may be carried out by means such as address verification letter, contact point verification, deliverables, etc. d) RE shall obtain PAN from the customer and the PAN shall be verified from the verification facility of the issuing authority. e) First transaction in such accounts shall be a credit from existing KYC-complied bank account of the customer.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 46
+Clause number: 41
+Text: 127Accounts of Politically Exposed Persons (PEPs) A. REs shall have the option of establishing a relationship with PEPs (whether as customer or beneficial owner)  provided that, apart from performing normal customer due diligence: (a) REs have in place appropriate risk management systems to determine whether the customer or the beneficial owner is a PEP; (b) Reasonable measures are taken by the REs for establishing the source of funds / wealth; (c) the approval  to open an account for a PEP shall be obtained from the senior management ; (d) all s uch accounts are subjected to enhanced monitoring on an on- going basis; (e)  in the event of an existing customer or the beneficial owner of an existing account subsequently becoming a PEP, senior management’s approval is obtained to continue the business relationship; B. These instructions shall also be applicable to family members or close associates of PEPs. 128Explanation: For the purpose of this paragraph, “Politically Exposed Persons” (PEPs) are individuals who are or have been entrusted with prominent public functions by a foreign country , including the Heads of States/Governments, senior politicians, senior government or judicial or military officers, senior executives of state-owned corporations and important political party officials.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 46
+Clause number: 42
+Text: Client accounts opened by professional intermediaries: REs shal l ensure while opening client accounts through professional intermediaries, that: (a) Clients shall be identified when client account is opened by a professional intermediary on behalf of a single client. 128  Inserted vide circular DOR.AML.REC.66/14.01.001/2023-24 dated January 04, 2024.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 47
+Clause number: 43
+Text: 129Simplified norms for Self Help Groups (SHGs) (a) CDD of all the members of SHG shall not be required while opening the savings bank account of the SHG. (b) CDD of all the office bearers shall suffice. (c) 130 CDD of all the members of SHG may be undertaken at the time of credit linking of SHGs.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 47
+Clause number: 44
+Text: Procedure to be followed by banks while opening account s of foreign students (a) Banks shall, at their option, open a Non-Resident Ordinary (NRO) bank account of a foreign student on the basis of his/her passport (with visa & immigration endorsement) bearing the proof of identity and address in the home country together with a photograph and a letter offering admission from the educational institution in India.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 48
+Clause number: 45
+Text: Simplified KYC norms for Foreign Portfolio Investors (FPIs) Accounts of FPIs which are eligible/ registered as per SEBI guidelines,  for the purpose of investment under Portfolio Investment Scheme (PIS), shall be opened by accepting KYC documents as detailed in Annex IV , subject to Income Tax (FATCA/CRS) Rules. Provided that banks shall obtain undertaking from FPIs or the Global Custodian acting on behalf of the FPI that as and when required, the exempted documents as detailed in Annex IV will be submitted.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 49
+Clause number: 46
+Text: 131The following steps shall be taken regarding maintenance, preservation and reporting of customer information, with reference to provisions of PML Act and Rules. REs shall, (a) maintain all necessary records of transactions between the RE and the customer, both domestic and international, for at least five years from the date of transaction; (b) preserve the records pertaining to the identification of the customers and their addresses obtained while opening the account and during the course of business relationship, for at least five years after the business relationship is ended; (c) 132make available swiftly, the identification records and transaction data to the competent authorities upon request; (d) introduce a system of maintaining proper record of transactions prescribed under Rule 3 of Prevention of Money Laundering (Maintenance of Records) Rules, 2005 (PML Rules, 2005); (e) maintain all necessary information in respect of transactions prescribed under PML Rule 3 so as to permit reconstruction of individual transaction, including the following: (i) the nature of the transactions; (ii) the amount of the transaction and the currency in which it was denominated; (iii) the date on which the transaction was conducted; and (iv) the parties to the transaction. (f) evolve a system for proper maintenance and preservation of account information in a manner that allows data to be retrieved easily and quickly whenever required or when requested by the competent authorities; (g) maintain records of the identity and address of their customer, and records in respect of transactions referred to in Rule 3 in hard or soft format. 133Explanation. – For the purpose of this paragraph, the expressions "records pertaining to the identification", “identification records”, etc., shall include 133  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 51
+Clause number: 47
+Text: REs shall furnish to the Director, Financial Intelligence Unit- India (FIU-IND), information referred to in rule 3 of the PML (Maintenance of Records) Rules, 2005 in terms of rule 7 thereof. Explanation: In terms of Third Amendment Rules  notified September 22, 2015 regarding amendment to sub rule 3 and 4 of rule 7, Director, FIU -IND shall have powers to issue guidelines to the REs for detecting transactions referred to in various clauses of sub-rule (1) of rule 3, to direct them about the form of furnishing information and to specify the procedure and the manner of furnishing information.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 51
+Clause number: 48
+Text: The reporting formats and comprehensive reporting format guide, prescribed/ released by FIU-IND and Report Generation Utility and Report Validation Utility developed to assist reporting entities in the preparation of prescribed reports shall be taken note of. The editable electronic utilities to file electronic Cash Transaction Reports (CTR) / Suspicious Transaction Reports (STR) which FIU- IND has placed on its website shall be made use of by REs which are yet to install/adopt suitable technological tools for extracting CTR/STR from their live transaction data. The Principal Officers of those REs, whose all branches are not fully computerized, shall have suitable arrangement to cull out the transaction details from branches which are not yet computerized and to feed the data into an electronic file with the help of the editable electronic utilities of CTR/STR as have been made available by FIU -IND on its web site http://fiuindia.gov.in.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 51
+Clause number: 49
+Text: 134While furnishing information to the Director, FIU -IND, delay of each day in not reporting a transaction or delay of each day in rectifying a mis-represented transaction beyond the time limit as specified in the Rule shall be constituted as a separate violation. REs shall not put any restriction on operations in the accounts merely on the basis of the STR filed. Every RE, its directors, officers, and all employees shall ensure that the fact of maintenance of records referred to in rule 3 of the PML (Maintenance of Records) Rules, 2005 and furnishing of the information to the Director is
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 52
+Clause number: 50
+Text: Robust software, throwing alerts when the transactions are inconsistent with risk categorization and updated profile of the customers shall be put in to use as a part of effective identification and reporting of suspicious transactions.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 53
+Clause number: 51
+Text: 135Obligations under the Unlawful Activities (Prevention) (UAPA) Act, 1967: (a) REs shall ensure that in terms of section 51A of the Unlawful Activities (Prevention) (UAPA) Act, 1967 and amendments thereto, they do not have any account in the name of individuals/entities appearing in the lists of individuals and entities, suspected of having terrorist links, which are approved by and periodically circulated by the United Nations Security Council (UNSC). The details of the two lists are as under: i. The “ISIL (Da’esh) &Al -Qaida Sanctions List ”, established and maintained pursuant to Security Council res olutions 1267/1989/2253, which includes names of individuals and entities associated with the Al- Qaida is available at www.un.org/securitycouncil/sanctions/1267/aq_sanctions_list ii. The “Taliban Sanctions List”, established and maintained pursuant to Security Council resolution 1988 (2011) , which includes names of individuals and entities associated with the Taliban is available at https://www.un.org/securitycouncil/sanctions/1988/materials REs shall also ensure to refer to the lists as available in the Schedules to the Prevention and Suppression of Terrorism (Implementation of Security Council Resolutions) Order, 2007, as amended from time to time. The aforementioned lists, i.e., UNSC Sanctions Lists and lists as available in the Schedules to the Prevention and Suppression of Terrorism (Implementation of Security Council Resolutions) Order, 2007, as amended from time to time, shall be verified on daily basis and any modifications to the lists in terms of additions, deletions or other changes shall be taken into account by the REs for meticulous compliance. (b) Details of accounts resembling any of the individuals/entities in the lists shall be reported to FIU -IND apart from advising Ministry of Home Affairs (MHA) as required under UAPA notification dated 136February 2, 2021 (Annex II of this Master Direction). 53 have been consolidated in paragraph 51 vide this amendment.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 54
+Clause number: 52
+Text: 138Obligations under Weapons of Mass Destruction (WMD) and their Delivery Systems (Prohibition of Unlawful Activities) Act, 2005 (WMD Act, 2005): (a) 139REs shall ensure meticulous compliance with the “Procedure for Implementation of section 12A of the Weapons of Mass Destruction (WMD) and their Delivery Systems (Prohibit ion of Unlawful Activities) Act, 2005” laid down in terms of section 12A of the WMD Act, 2005 vide Order dated September 1, 2023, by the Ministry of Finance, Government of India ( Annex III of this Master Direction). (b) In accordance with paragraph 3 of the aforementioned Order, REs shall ensure not to carry out transactions in case the particulars of the individual / entity match with the particulars in the designated list. (c) Further, REs shall run a check, on the given parameters, at t he time of establishing a relation with a customer and on a periodic basis to verify whether individuals and entities in the designated list are holding any funds, financial asset, etc., in the form of bank account, etc. (d) 140In case of match in the above cases, REs shall immediately inform the transaction details with full particulars of the funds, financial assets or economic resources involved to the Central Nodal Officer (CNO), designated as the authority to exercise powers under section 12A of the WMD Act, 2005. A copy of the communication shall be sent to State Nodal Officer, where the account / transaction is held and to the RBI. It may be noted that in terms of Paragraph 1 of the Order, Director, FIU -India has been designated as the CNO. (e) REs may refer to the designated list, as amended from time to time, available on the portal of FIU-India. 138  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 55
+Clause number: 53
+Text: REs shall verify every day, the ‘UNSCR 1718 Sanctions List of Designated Individuals and Entities‘, as available at https://www.mea.gov.in/Implementation- of-UNSC-Sanctions-DPRK.htm, to take into account an y modifications to the list in terms of additions, deletions or other changes and also ensure compliance with the ‘Implementation of Security Council Resolution on Democratic People’s Republic of Korea Order, 2017’, as amended from time to time by the Central Government. 53A. 141In addition to the above, REs shall take into account – (a) other UNSCRs and (b) lists in the first schedule and the fourth schedule of UAPA,  1967 and any amendments to the same for compliance with the Government orders on implementation of section 51A of the UAPA and section 12A of the WMD Act. 53B. 142REs shall undertake countermeasures when called upon to do so by any international or intergovernmental organisation of which India is a member and accepted by the Central Government.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 55
+Clause number: 54
+Text: Jurisdictions that do not or insufficiently apply the FATF Recommendations (a) 143FATF Statements circulated by Reserve Bank of India from time to time, and publicly available information, for identifying countries, which do not or insufficiently apply the FATF Recommendations, shall be considered. REs shall 141  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023. 142  Inserted vide circular DOR.AML.REC.44/14.01.001/2023-24 dated October 17, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 57
+Clause number: 55
+Text: 145Secrecy Obligations and Sharing of Information: (a) REs shall maintain secrecy regarding the customer information which arises out of the contractual relationship between the RE and customer. (b) Information collected from customers for the purpose of opening of account shall be treated as confidential and details thereof shall not be divulged for the purpose of cross selling, or for any other purpose without the express permission of the customer. (c) While considering the requests for data/information from Government and other agencies, REs shall satisfy themselves that the information being sought is not of such a nature as will violate the provisions of the laws relating to secrecy in the transactions. (d) The exceptions to the said rule shall be as under: i. Where disclosure is under compulsion of law, ii. Where there is a duty to the public to disclose, iii. Where the interest of RE requires disclosure, and iv. Where the disclosure is made with the express or implied consent of the customer. 55A. 146Compliance with the provisions of Foreign Contribution (Regulation) Act, 2010 Banks shall ensure adherence to the provisions of Foreign Contribution (Regulation) Act, 2010 and Rules made thereunder. Further, banks  shall also ensure meticulous compliance with any instructions / communications on the matter issued from time to time by the Reserve Bank based on advice received from the Ministry of Home Affairs, Government of India.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 57
+Clause number: 56
+Text: 147CDD Procedure and sharing KYC information with Central KYC Records Registry (CKYCR) (a) Government of India has authorised the Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI), to act as, and to perform the functions of the CKYCR vide Gazette Notification No. S.O. 3183(E) dated November 26, 2015. 146  Inserted vide circular DOR.AML.REC.44/14.01.001/2023-24 dated October 17, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 59
+Clause number: 57
+Text: Reporting requirement under Foreign Account Tax Compliance Act (FATCA) and Common Reporting Standards (CRS) Under FATCA and CRS, REs shall adhere to the provisions of Income Tax Rules 114F, 114G and 114H and determine whether they are a Reporting Financial Institution as defined in Income Tax Rule 114F and if so, shall take following steps for complying with the reporting requirements: (a) Register on the related e-filling portal of Income Tax Department as Reporting Financial Institutions at the link https://incometaxindiaefiling.gov.in/ post login - -> My Account --> Register as Reporting Financial Institution, 150  Inserted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 60
+Clause number: 58
+Text: Period for presenting payment instruments Payment of cheques/drafts/pay orders/banker’s cheques, if they are presented beyond the period of three months from the date of such instruments, shall not be made.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 60
+Clause number: 59
+Text: 151Operation of Bank Accounts & Money Mules The instructions on opening of accounts and monitoring of transactions shall be strictly adhered to, in order to minimise the operations of “Money Mules” which are used to launder the proceeds of fraud schemes (e.g., phishing and identity theft) by criminals who gain illegal access to deposit accounts by recruiting third parties which act as “money mules.” Banks shall undertake diligence measures and meticulous monitoring to identify
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 61
+Clause number: 60
+Text: Collection of Account Payee Cheques Account payee cheques for any person other than the payee constituent shall not be collected. Banks shall, at their option, collect account payee cheques drawn for an amount not exceeding rupees fifty thousand to the account of their customers who are co-operative credit societies, provided the payees of such cheques are the constituents of such co-operative credit societies.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 61
+Clause number: 61
+Text: (a) 152A Unique Customer Identification Code (UCIC) shall be allotted while entering into new relationships with individual customers as also the existing individual customers by REs. (b) 153The REs shall, at their option, not issue UCIC to all walk -in/occasional customers provided it is ensured that there is adequate mechanism to identify such walk-in customers who have frequent transactions with them and ensure that they are allotted UCIC.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 61
+Clause number: 62
+Text: 154Introduction of New Technologies REs shall identify and assess the ML/TF risks that may arise in relation to the development of new products and new business practices, including new delivery mechanisms, and the use of new or developing technologies for both new and pre - existing products. Further, REs shall ensure: (a) to undertake the ML/TF risk assessments prior to the launch or use of such products, practices, services, technologies; and (b) adoption of a risk -based approach to manage and mitigate the risks through appropriate EDD measures and transaction monitoring, etc.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 62
+Clause number: 63
+Text: 155Correspondent Banking Banks shall have a policy approved by their Boards, or by a committee headed by the Chairman/CEO/MD to lay down parameters for approving cross-border correspondent banking and other similar relationships. In addition to performing normal CDD measures, such relationships shall be subject to the following conditions: (a) Banks shall gather sufficient information about a respondent bank to understand fully the nature of the respondent bank’s business and to determine from publicly available information the reputation of the respondent bank and the quality of supervision, including whether it has been subjected to a ML/TF investigation or regulatory action. Banks shall assess the respondent bank’s AML/CFT controls. (b) The information gathered in relation to the nature of business of the respondent bank shall include information on management, major business activities, purpose of opening the account, identity of any third-party entities that will use the correspondent banking services, regulatory/supervisory framework in the respondent bank’s home country among other relevant information. (c) Prior approval from senior management shall be obtained for establishing new correspondent banking relationships . However, p ost facto approval of the Board or the Committee empowered for this purpose shall also be taken. (d) Banks shall clearly document and understand the respective AML/CFT responsibilities of institutions involved. (e) In the case of payable- through-accounts, the correspondent bank shall be satisfied that the respondent bank has conducted CDD on  the customers having direct access to the accounts of the correspondent bank  and is undertaking on-going 'due diligence' on them. (f) The correspondent bank shall ensure that the respondent bank is able to provide the relevant CDD information immediately on request. (g) Correspondent relationship shall not be entered into or continued with a shell bank. (h) It shall be ensured that the respondent banks do not permit their accounts to be used by shell banks. (i) Banks shall be cautious of correspondent banking relationships with institutions located in jurisdictions which have strategic deficiencies or have not made sufficient progress in implementation of FATF Recommendations.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 63
+Clause number: 64
+Text: 156Wire Transfer A. Information requirements for wire transfers for the purpose of this Master Direction: i. All cross -border wire transfers  shall be accompanied by accurate, complete, and meaningful originator and beneficiary information as mentioned below: a. name of the originator; b. the originator account number where such an account is used to process the transaction; c. the originator’s address, or national identity number, or customer identification number, or date and place of birth; d. name of the beneficiary; and e. the beneficiary account number where such an account is used to process the transaction. In the absence of an account, a unique transaction reference number should be included which permits traceability of the transaction. ii. In case of batch transfer, where several individual cross -border wire transfers from a single originator are bundled in a batch file for transmission to beneficiaries, they  (i.e., individual transfers)  are exempted from the requirements of clause (i) above in respect of originator information, provided that they include the originator’s account number or unique transaction reference number, as mentioned above, and the  batch file contains required and accurate originator information, and full beneficiary information, that is fully traceable within the beneficiary country. iii. Domestic wire transfer, where the originator is an account holder  of the ordering RE, shall be accompanied by originator and beneficiary information, as indicated for cross -border wire transfers in (i) and (ii) above. iv. 157Domestic wire transfers of rupees fifty thousand and above, where the originator is not an account holder of the ordering RE , shall also  be
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 67
+Clause number: 65
+Text: Issue and Payment of Demand Drafts, etc., Any remittance of funds by way of demand draft, mail/telegraphic transfer/NEFT/IMPS or any other mode and issue of travelers’ cheques for value of rupees fifty thousand and above shall be effected by debit to the customer’s account or against cheques and not against cash payment. Further, the name of the purchaser shall be incorporated on the face of the demand draft, pay order, banker’s cheque, etc., by the issuing bank. These instructions shall take effect for such instruments issued on or after September 15, 2018.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 68
+Clause number: 66
+Text: 160Quoting of PAN Permanent account number (PAN) or equivalent e- document thereof of customers shall be obtained and verified while undertaking transactions as per the provisions of Income Tax Rule 114B applicable to banks, as amended from time to time. Form 60 shall be obtained from persons who do not have PAN or equivalent e- document thereof.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 68
+Clause number: 67
+Text: Selling Third party products REs acting as agents while selling third party products as per regulations in force from time to time shall comply with the following aspects for the purpose of these directions: (a) the identity and address of the walk -in customer shall be verified for transactions above rupees fifty thousand as required under paragraph 13(e) of this Direction. (b)  161transaction details of sale of third- party products and related records shall be maintained as prescribed in paragraph 46 of Chapter VII. (c)  AML software capable of capturing, generating and analysing alerts for the purpose of filing CTR/STR in respect of transactions relating to third party products with customers including walk-in customers shall be available. (d) transactions involving rupees fifty thousand and above shall be undertaken only by: •  debit to customers’ account or against cheques;  and •  obtaining and verifying the PAN given by the account-based as well as walk-in customers. (e) Instruction at ‘d’ above shall also apply to sale of REs’ own products, payment of dues of credit cards/sale and reloading of prepaid/travel cards and any other product for rupees fifty thousand and above.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 68
+Clause number: 68
+Text: At-par cheque facility availed by co-operative banks (a) The ‘at par’ cheque facility offered by commercial banks to co-operative banks shall be monitored and such arrangements be reviewed to assess the risks including credit risk and reputational risk arising therefrom. (b) The right to verify the records maintained by the customer cooperative banks/ societies for compliance with the extant instructions on KYC and AML under such arrangements shall be retained by banks.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 69
+Clause number: 69
+Text: Issuance of Prepaid Payment Instruments (PPIs): PPI issuers shall ensure that the instructions issued by Department of Payment and Settlement System of Reserve Bank of India through their Master Direction are strictly adhered to.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 69
+Clause number: 70
+Text: 162Hiring of Employees and Employee training (a) Adequate screening mechanism, including Know Your Employee / Staff policy, as an integral part of their personnel recruitment/hiring process shall be put in place. (b) REs shall endeavour to ensure that the staff dealing with / being deployed for KYC/AML/CFT matters have : high integrity and ethical standards, good understanding of extant KYC/AML/CFT standards, effective communicati on skills and ability to keep up with the changing KYC/AML/CFT landscape, nationally and internationally. REs shall also strive to develop an environment which fosters open communication and high integrity amongst the staff. (c) On-going employee training programme shall be put in place so that the members of staff are adequately trained in KYC/AML/CFT policy. The focus
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 70
+Clause number: 71
+Text: 163Deleted Chapter XI Repeal Provisions
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 70
+Clause number: 72
+Text: With the issue of these directions, the instructions / guidelines contained in the circulars mentioned in the Appendix, issued by the Reserve Bank stand repealed.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 70
+Clause number: 73
+Text: All approvals / acknowledgements given under the above circulars shall be deemed as given under these directions.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 70
+Clause number: 74
+Text: All the repealed circulars are deemed to have been in force prior to the coming into effect of these directions. 163  Deleted vide circular DOR.AML.REC.111/14.01.001/2023-24 dated April 28, 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 74
+Clause number: 2
+Text: In order to ensure expeditious and effective implementation of the provisions of Section 51A, a revised procedure is outlined below in supersession of earlier orders and guidelines on the subject:
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 74
+Clause number: 3
+Text: Appointment and communication details of the UAPA Nodal Officers: 3.1 The Joint  Secretary (CTCR), Ministry of Home Affairs would be the Central [designated] Nodal Officer for the UAPA [Telephone Number: 011- 23093124, 011- 230923465 (Fax), email address:  jsctcr-mha@gov.in]. 3.2 The Ministry of External Affairs, Department of Economic Affairs, Ministry of
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 75
+Clause number: 4
+Text: Communication of the list of designated individuals/ent ities: 4.1 The Ministry of External Affairs shall update the list of individuals and entities subject to the UN sanction measures whenever changes are made in the lists by the UNSC 1267 Committee pertaining to Al Qaida and Da’esh and the UNSC 1988 Committee pertaining to Taliban. On such revisions, the Ministry of External Affairs would electronically forward the changes without delay to the designated Nodal Officers in the Ministry of Corporate Affairs, CBIC, Financial Regulators, FIU –IND, CTCR Division and Foreigners Division in MHA. 4.2 The Financial Regulators shall forward the list of designated persons as mentioned in Para 4(i) above, without delay to the banks, stock exchanges/ depositories, intermediaries regulated by SEBI and insurance companies. 4.3 The Central [designated] Nodal Officer for the UAPA shall forward the designated list as mentioned in Para 4(i) above, to all the UAPA Nodal Officers of States/UTs without delay. 4.4 The UAPA Nodal Officer in Foreigners Division of MHA shall forward the designated list as mentioned in Para 4(i) above, to the immigration authorities and security agencies without delay. 4.5 The Regulators of the real estate agents, dealers in precious metals & stones (DPMS) and DNFBPs shall forward the list of designated persons as mentioned in Para 4(i) above, to the real estate agents, dealers in precious metals & stones (DPMS) and DNFBPs without delay.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 75
+Clause number: 5
+Text: Regarding funds, financial assets or economic resources or related services held in the form of bank accounts, stocks or Insurance policies etc.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 77
+Clause number: 6
+Text: Regarding financial assets or economic resources of the nature of immovable properties: 6.1 The Central [designated] Nodal Officer for the UAPA shall electronically forward the designated list to the UAPA Nodal Officers of all States and UTs with request to have the names of the designated individuals/entities, on the given parameters, verified from the records of the office of the Registrar performing the work of registration of immovable properties in their respective jurisdiction, without delay. 6.2 In case, the designated individuals/entities are holding financial assets or economic resources of the nature of immovable property and if any match with the designated individuals/entities is found, the UAPA Nodal Officer of the State/UT would cause communication of the complete particulars of such individual/entity along with complete details of the financial assets or economic resources of the nature of immovable property to the Central [designated] Nodal Officer for the UAPA without delay at Fax No. 011-23092551 and also convey over telephone No. 011-23092548. The particulars apart from being sent by post would necessarily be conveyed on email id: jsctcr-mha@gov.in. 6.3 The UAPA Nodal Officer of the State/UT may cause such inquiry to be conducted by the State Police so as to ensure that the particulars sent by the Registrar performing the work of registering immovable properties are indeed of these designated individuals/entities. This verification shall be completed without delay and shall be conveyed within 24 hours of the verification, if it matches with the particulars of the designated individual/entity to the Central [designated] Nodal Officer for the UAPA at the given Fax, telephone numbers and also on the email id. 6.4 The Central [designated] Nodal Officer for the UAPA may also have the verification conducted by the Central Agencies. This verification would be completed expeditiously. 6.5 In case, the results of the verification indicates that the particulars match with those of designated individuals/entities, an order under Section 51A of the UAPA shall be issued by the Central [designated] Nodal Officer for the UAPA without delay and conveyed to the concerned Registrar performing the work of registering immovable properties and to FIU-IND under intimation to the concerned UAPA Nodal Officer of the State/UT.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 78
+Clause number: 7
+Text: Regarding the real -estate agents, dealers of precious metals/stones (DPMS) and other Designated Non- Financial Businesses and Professions (DNFBPs) and any other person: (i) The Designated Non- Financial Businesses and Professions (DNFBPs), inter alia, include casinos, real estate agents, dealers in precious metals/stones (DPMS), lawyers/notaries, accountants, company service prov iders and societies/ firms and non-profit organizations.  The list of designated entities/individuals should be circulated to all DNFBPs by the concerned Regulators without delay. (a)  The DNFBPs are required to ensure that if any designated individual/ent ity approaches them for a transaction or relationship or attempts to undertake such transactions, the dealer should not carry out such transactions and, without delay, inform the UAPA Nodal officer of the State/UT with details of the funds/assets held and the details of the transaction, who in turn would follow the same procedure as in para 6.2 to 6.6 above. Further, if the dealers hold any assets or funds of the designated individual/entity, either directly or indirectly, they shall freeze the same without  delay and inform the UAPA Nodal officer of the State/UT. (ii) The CBIC shall advise the dealers of precious metals/stones (DPMS) that if any designated individual/entity approaches them for sale/purchase of precious metals/stones or attempts to undertake such transactions the dealer should not carry out such transaction and without delay inform the CBIC, who in turn follow the similar procedure as laid down in the paragraphs 6.2 to 6.5 above. (iii) The UAPA Nodal Officer of the State/UT shall advise the Registrar of Societies/ Firms/ non -profit organizations that if any designated individual/ entity is a shareholder/ member/ partner/ director/ settler/ trustee/ beneficiary/ beneficial owner of any society/ partnership firm/ trust/ non- profit organization, t hen the Registrar should inform the UAPA Nodal Officer of the State/UT without delay, who will, in turn, follow the procedure as laid down in the paragraphs 6.2 to 6.5 above. The Registrar should also be advised that no societies/ firms/ non- profit organizations should be allowed to be registered, if any of the designated individual/ entity is a director/ partner/ office bearer/ trustee/ settler/ beneficiary or beneficial owner of such juridical person and in case such request is received, then the Registrar shall inform the UAPA Nodal Officer of the concerned State/UT without delay, who will, in turn, follow the procedure laid down in the  paragraphs 6.2 to 6.5 above.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 80
+Clause number: 8
+Text: Regarding implementation of requests received from foreign countries under U.N. Security Council Resolution 1373 of 2001: 8.1 The U.N. Security Council Resolution No.1373 of 2001 obligates countries to freeze without delay the funds or other assets of persons who commit, or attempt to commit, terrorist acts or participate in  or facilitate the commission of terrorist acts; of entities owned or controlled directly or indirectly by such persons; and of persons and entities acting on behalf of, or at the direction of such persons and entities, including funds or other assets derived or generated from property owned or controlled, directly or indirectly, by such persons and associated persons and entities. Each individual country has the authority to designate the persons and entities that should have their funds or other assets fr ozen. Additionally, to ensure that effective cooperation is developed among countries, countries should examine and give effect to, if appropriate, the actions initiated under the freezing mechanisms of other countries. 8.2 To give effect to the requests of foreign countries under the U.N. Security Council Resolution 1373, the Ministry of External Affairs shall examine the requests made by the foreign countries and forward it electronically, with their comments, to the Central [designated] Nodal Officer for the UAPA for freezing of funds or other assets. 8.3 The Central [designated] Nodal Officer for the UAPA shall cause the request to be examined without delay, so as to satisfy itself that on the basis of applicable legal principles, the requested designat ion is supported by reasonable grounds, or a reasonable basis, to suspect or believe that the proposed designee is a terrorist, one who finances terrorism or a terrorist organization, and upon his satisfaction, request would be electronically forwarded to the Nodal Officers in Regulators, FIU-IND and to the Nodal Officers of the States/UTs. The proposed designee, as mentioned above would be treated as designated individuals/entities.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 80
+Clause number: 9
+Text: Upon receipt of the requests by these Nodal Officers from the Central [designated] Nodal Officer for the UAPA, the similar procedure as enumerated at paragraphs 5 and 6 above shall be followed. The freezing orders shall be issued without prior notice to the designated persons involved.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 80
+Clause number: 10
+Text: Regarding exemption, to be granted to the above orders in accordance with UNSCR 1452.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 81
+Clause number: 11
+Text: Regarding procedure for unfreezing of funds, financial assets or economic resources or related services of individuals/entities inadvertently affected by the freezing mechanism upon verification that the person or entity is not a designated person: 11.1 Any individual or entity, if it has evidence to prove that the freezing of funds, financial assets or economic resources or related services, owned/held by them has been inadvertently frozen, they shall move an application giving the requisite evidence, in writing, to the concerned bank, stock exchanges/ depositories, intermediaries regulated by SEBI, insurance companies, Registrar of Immovable Properties, ROC, Regulators of DNFBPs and the UAPA Nodal Officers of State/UT.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 82
+Clause number: 12
+Text: Regarding prevention of entry into or transit through India: 12.1 As regards prevention of entry into or transit through India of the designated individuals, the UAPA Nodal Officer in the Foreigners Division of MHA, shall forward the designated lists to the immigration authorities and security agencies with a request to prevent the entry into or the transit through India. The order shall take place without prior notice to the designated individuals/entities. 12.2 The immigration authorities shall ensure strict compliance of the order and also communicate the details of entry or transit through India of the designated individuals as prevented by them to the UAPA Nodal Officer in Foreigners Division of MHA.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 82
+Clause number: 13
+Text: Procedure for communication of compliance of action taken under Section 51A:  The Central [designated] Nodal Officer for the UAPA and the Nodal
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 83
+Clause number: 14
+Text: Communication of the Order issued under Section 51A of Unlawful Activities (Prevention) Act, 1967:  The order issued und er Section 51A of the Unlawful Activities (Prevention) Act, 1967 by the Central [designated] Nodal Officer for the UAPA relating to funds,  financial assets or economic resources or related services, shall be communicated to all the UAPA nodal officers in the country, the Regulators of Financial Services, FIU -IND and DNFBPs, banks, depositories/stock exchanges, intermediaries regulated by SEBI, Registrars performing the work of registering immovable properties through the UAPA Nodal Officer of the State/UT.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 83
+Clause number: 15
+Text: All concerned are requested to ensure strict compliance of this order. (Ashutosh Agnihotri) Joint Secretary to the Government of India To, 1) Governor, Reserve Bank of India, Mumbai 2) Chairman, Securities & Exchange Board of India, Mumbai 3) Chairman, Insurance Regulatory and Development Authority, Hyderabad. 4) Foreign Secretary, Ministry of External Affairs, New Delhi. 5) Finance Secretary, Ministry of Finance, New Delhi. 6) Revenue Secretary, Department of Revenue, Ministry of Finance, New Delhi. 7) Secretary, Ministry of Corporate Affairs, New Delhi 8) Chairman, Central Board of Indirect Taxes & Customs, New Delhi. 9) Director, Intelligence Bureau, New Delhi. 10) Additional Secretary, Department of Financial Services, Ministry of Finance, New Delhi. 11) Chief Secretaries of all States/Union Territories 12) Principal Secretary (Home)/Secretary (Home) of all States/ Union Territories 13) Directors General of Police of all States & Union Territories 14) Director General of Police, National Investigation Agency, New Delhi. 15) Commissioner of Poli ce, Delhi. 16) Joint Secretary (Foreigners), Ministry of Home Affairs, New Delhi. 17) Joint Secretary (Capital Markets), Department of Economic Affairs, Ministry of Finance, New Delhi. 18) Joint Secretary (Revenue), Department of Revenue, Ministry of Finance, New Delhi. 19) Director (FIU -IND), New Delhi. Copy for information to: -
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 83
+Clause number: 1
+Text: Sr. PPS to HS
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 83
+Clause number: 2
+Text: PS to SS (IS)
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 85
+Clause number: 1
+Text: Appointment and communication details of Section 12A Nodal Officers: 1.1 In exercise of the powers conferred under Section 7(1) of the Act, the Central Government assigns   Director, FIU -India, Department of Revenue, Ministry of Finance, as the authority to exercise powers under Section 12A of the Act. The Director, FIU-India shall be hereby referred to as the Central Nodal Officer (CNO) for the purpose of this order. [Telephone Number: 011- 23314458, 011- 23314435, 011- 23314459 (FAX), email address: dir@fiuindia.gov.in]. 1.2 Regulator under this order shall have the same meaning as defined in Rule 2(fa) of Prevention of Money-Laundering (Maintenance of Records) Rules, 2005. Reporting Entity (RE) shall have the same meaning as defined in Section 2 (1) (wa) of Prevention of Money -Laundering Act, 2002. DNFPBs is as defined in section 2(1) (sa) of Prevention of Money-Laundering Act, 2002. 1.3 The Regulators, Ministry of Corporate Affairs and Foreigners Division of MHA shall notify a Nodal Officer for implementation of provisions of Section 12A of the Act. The Regulator may notify the Nodal Officer appointed for implementation of provisions of Section 51A of UAPA, also, as the Nodal Officer for implementation of Section 12A of the Act. All the States and UTs shall notify a State Nodal officer for implementation of Section 12A of the Act. A State/UT may notify the State Nodal Officer appointed for implementation of provisions of Section 51A of UAPA, also, as the Nodal Officer for implementation of Section 12A of the Act. 1.4 The CNO shall maintain an updated list of all Nodal Officers, and share the updated list with all Nodal Officers periodically. The CNO shall forward the updated list of all Nodal Officers to all REs.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 85
+Clause number: 2
+Text: Communication of the lists of designated individuals/entities: 2.1 The Ministry of External Affairs will electronically communicate, without delay, the changes made in the list of designated individuals and entities (hereinafter referred to as ‘designated list’) in line with section 12A (1) to the CNO and Nodal officers. 2.1.1 Further, the CNO shall maintain the Designated list on the portal of FIU -India. The list would be updated by the CNO, as and when it is updated, as per para 2.1 above, without delay. It shall make available for all Nodal officers, the State Nodal Officers, and to the Registrars performing the work of registration of immovable properties, either directly or through State Nodal Officers, without delay. 2.1.2 The Ministry of External Affairs may also share other information relating to prohibition / prevention of financing of prohibited activity under Section 12A (after its initial assessment of the relevant factors in the case) with the CNO and other
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 86
+Clause number: 3
+Text: Regarding funds, financial assets or economic resources or related services held in the form of bank accounts, stocks or insurance policies, etc. 3.1 All Financial Institutions shall – i. Verify if the particulars of the entities/individual, party to the financial transactions, match with the particulars of designated list and in case of match, REs shall not carry out such transaction and shall immediately inform the transaction details with full particulars of the funds, financial assets or economic resources involved to the CNO by email, FAX and by post, without delay. ii. Run a check, on the given parameters, at the time of establishing a relation with a customer and on a periodic basis t o verify whether individuals and entities in the designated list are holding any funds, financial assets or economic resources or related services, in the form of bank accounts, stocks, Insurance policies etc. In case, the particulars of any of their customers match with the particulars of designated list, REs shall immediately inform full particulars of the funds, financial assets or economic resources or related services held in the form of bank accounts, stocks or insurance policies etc., held on their books to the CNO by email, FAX and by post, without delay. iii. The REs shall also send a copy of the communication, mentioned in 3.1 (i) and (ii) above, to State Nodal Officer, where the account/transaction is held, and to their Regulator, as the case may be, without delay. iv. In case there are reasons to believe beyond doubt that funds or assets held by a customer would fall under the purview of clause (a) or (b) of sub-section (2) of Section 12A, REs shall prevent such individual/entity from conducting financial transactions, under intimation to the CNO by email, FAX  and by post , without delay. 3.2 On receipt of the particulars, as referred to in Paragraph 3.1 above, the CNO would cause a verification to be conducted by the State Pol ice and/or the Central Agencies so as to ensure that the individuals/entities identified by the REs are the ones in designated list and the funds, financial assets or economic resources or related services, reported by REs are in respect of the designated individuals/entities. This verification would be completed expeditiously from the date of receipt of such particulars. 3.3 In case, the results of the verification indicate that the assets are owned by, or are held for the benefit of, the designated indiv iduals/entities, an order to freeze these
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 87
+Clause number: 4
+Text: Regarding financial assets or economic resources of the nature of immovable properties: 4.1 The Registrars performing work of registration of immovable properties shall -- i. Verify if the particulars of the entities/individual, party to the transactions, match with the particulars of the designated list, and, in case of match, shall not carry out such transaction and immediately inform the details with full particulars of the assets or economic resources involved to the State Nodal Officer, without delay. ii. Verify from the records in their respective jurisdiction, without delay, on given parameters, if the details match with the details of the individuals and entities in the designated list. In case, the designated individuals/entities are holding financial assets or economic resources of the nature of immovable property, and if any match with the designated individuals/entities is found, the Registrar shall immediately inform the details with full particulars of the  assets or economic resources involved to the State Nodal Officer, without delay. iii. In case there are reasons to believe beyond doubt that assets that are held by an individual/entity would fall under the purview of clause (a) or (b) of sub- section (2) of Section 12A, Registrar shall prevent such individual/entity from conducting transactions, under intimation to the State Nodal Officer by email, FAX and by post , without delay. 4.2 the State Nodal Officer would cause communication of the complete particulars of such individual/entity along with complete details of the financial assets or economic resources to the CNO without delay by email, FAX and by post. 4.3 The State Nodal Officer may cause such inquiry to be conducted by the State Police so as to ensure that the particulars sent are indeed of these designated individuals/entities. This verification shall be completed without delay and shall be conveyed, within 24 hours of the verification, if it matches, with the particulars of the designated individual/entity, to the CNO without delay by email, FAX and by post. 4.4 The CNO may also have the verification conducted by the Central Agencies. This verification would be completed expeditiously. 4.5 In case, the results of the verification indicate that the assets are owned by, or are
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 88
+Clause number: 5
+Text: Regarding the real -estate agents, dealers of precious metals/stones (DPMS), Registrar of Societies/ Firms/ non-profit organizations, The Ministry of Corporate Affairs  and Designated Non -Financial Businesses and Professions (DNFBPs): (i) The dealers of precious metals/stones (DPMS) as notified under PML (Maintenance of Records) Rules, 2005 and Real Estate Agents, as notified under clause (vi) of Section 2(1) (sa) of Prevention of Money-Laundering Act, 2002, are required to ensure that if any designated individual/entity approaches them for sale/purchase of precious metals/stones/Real Estate Assets or attempts to undertake such transactions, the dealer should not carry out such transaction and, without delay, inform the Section 12A Nodal officer in the Central Board of Indirect Taxes and Customs (CBIC). Also, If the dealers hold any assets or funds of the designated individual/entity, they shall freeze the same without delay and inform the Section 12A Nodal officer in the CBIC, who will, in turn, follow procedure similar to as laid down for State Nodal Officer in the paragraphs 4.2 to 4.6. (ii) Registrar of Societies/ Firms/ non-profit organizations are required to ensure that if any designated individual/ entity is a shareholder/ member/ partner/ director/ settler/ trustee/ beneficiary/ beneficial owner of any society/ partnership firm/ trust/ non- profit organization, then the Registrar shall freeze any transaction for such designated individual/ entity and shall inform the State Nodal Officer, without delay, and, if such society/ p artnership firm/ trust/ non- profit organization holds funds or assets of designated individual/ entity, follow the procedure as laid down for State Nodal Officer in the paragraphs 4.2 to 4.6 above. The Registrar should also ensure that no societies/ firms/ non-profit organizations should be allowed to be registered if any of the designated individual/ entity is a director/ partner/ office bearer/ trustee/ settler/ beneficiary or beneficial owner of such juridical person and, in case, such request is received, then the Registrar shall inform the State Nodal Officer, without delay. (iii) The State Nodal Officer shall also advise appropriate department of the State/UT, administering the operations relating to Casinos, to ensure that the designated individuals/ entities should not be allowed to own or have beneficial ownership in any Casino operation. Further, if any designated individual/ entity visits or participates in any game in the Casino or if any assets of such designated individual/ entity are with the Casino operator, or if the particulars of any client match with the particulars of designated individuals/ entities, the Casino owner shall inform the State Nodal Officer, without delay, and shall freeze any such transaction.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 90
+Clause number: 6
+Text: Regarding exemption, to be granted to the above orders 6.1. The above provisions shall not apply to funds and other financial assets or economic resources that have been determined by the CNO to be: - (a) necessary for basic expenses, including payments for foodstuff, rent or mortgage,
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 91
+Clause number: 7
+Text: Regarding procedure for unfreezing of funds, financial assets or economic resources or related services of individuals/entities inadvertently affected by the freezing mechanism upon verification that the individual or entity is not a designated person or no longer meet the criteria for designation: 7.1 Any individual/entity, if it has evidence to prove that the freezing of funds, financial assets or economic resources or related services, owned/held has been inadvertently
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 92
+Clause number: 8
+Text: Procedure for communication of compliance of action taken under Section 12A: The CNO and the Nodal Officer in the Foreigners Division, MHA shall furnish the details of funds, financial assets or economic resources or related services of designated individuals/entities, frozen by an order, and details of the individuals whose entry into India or transit through India was prevented, respectively, to the Ministry of External Affairs, for onward communication to the United Nations.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 92
+Clause number: 9
+Text: Communication of the Order issued under Section 12A: The Order issued under Section 12A of the Act by the CNO relating to funds, financial assets or economic resources or related services, shall be communicated to all nodal officers in the country.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 92
+Clause number: 10
+Text: This order is issued in suppression of F.No.P-12011/14/2022-ES Cell-DOR, dated 30th January 2023.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 92
+Clause number: 11
+Text: All concerned are requested to ensure strict compliance of this order. (Manoj Kumar Singh) Director (HQ) To, 1)Governor, Reserve Bank of India, Mumbai 2)Chairman, Securities & Exchange Board of India, Mumbai 3)Chairman, Insurance Regulatory and Development Authority, Hyderabad. 4)Foreign Secretary, Ministry of External Affairs, New Delhi. 5)Finance Secretary, Ministry of Finance, New Delhi.
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 93
+Clause number: 1
+Text: Sr. PPS to HS
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 93
+Clause number: 2
+Text: PS to SS (IS)
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 1
+Text: DBOD.BP.BC.92/C.469-76  August 12, 1976
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 2
+Text: DBOD.GC.BC.62/c.408(A)/87   November 11, 1987
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 3
+Text: DBOD.BP.BC.114/C.469 (81)-91  April 19, 1991
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 4
+Text: DBOD.FMC.No.153/27.01.003/93-94  September 1, 1993
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 5
+Text: DBOD.GC.BC.193/17.04.001/93  November 18, 1993
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 6
+Text: DBOD.GC.BC.202/17.04.001/93  December 6, 1993
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 7
+Text: DBOD.No.GC.BC.46/17.04.001  April 22, 1994
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 8
+Text: DBOD.BP.BC.106/21.01.001/94   September 23,1994
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 9
+Text: DBOD.BP.BC.102/21.01.001/95  September 20, 1995
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 10
+Text: DBOD.BP.BC.42/21.01.001/96  April 6, 1996
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 11
+Text: DBOD.No.BP.BC.12/21.01.023/98  February 11, 1998
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 12
+Text: DBOD.BP.52/21.01.001/2001-02  December 5, 2001
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 13
+Text: DBOD.AML.BC.89/14.01.001/2001-02  April 15, 2002
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 14
+Text: DBOD.AML.BC.No.102/14.01.001/2001-02   May 10, 2002
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 15
+Text: DBOD.AML.BC.18/14.01.001/2002-03 August 16, 2002
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 16
+Text: DBOD.NO.AML.BC.58/14.01.001/2004-05  November 29, 2004
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 17
+Text: DBOD.NO.AML.BC.28 /14.01.001/2005-06  August 23, 2005
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 18
+Text: DBOD.NO.AML.BC.63/14.01.001/2005-06  February 15, 2006
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 19
+Text: DBOD.AML.BC. No.77/14.01.001/2006-07     April 13, 2007
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 20
+Text: DBOD.AML.BC.No. 63/14.01.001/2007-08   February 18, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 21
+Text: DBOD.AML.BC.No. 85/14.01.001/2007-08  May 22, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 22
+Text: DBOD.AML.BC.No.12/14.01.001/2008-09  July 1, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 97
+Clause number: 23
+Text: DBOD.AML.BC.No.2/14.01.001/2009-10  July 1, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 24
+Text: DBOD.AML.BC.No.43/14.01.001/2009-10  September 11, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 25
+Text: DBOD.AML.BC.No.44/14.01.001/2009-10  September 17, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 26
+Text: DBOD.AML.BC.No.68/14.01.001/2009-10  January 12, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 27
+Text: DBOD.AML.BC.No.80/14.01.001/2009-10  March 26, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 28
+Text: DBOD.AML.BC.No.95/14.01.001/2009-10  April 23, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 29
+Text: DBOD.AML.BC.No.108/14.01.001/2009-10  June 9, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 30
+Text: DBOD.AML.BC.No.109/14.01.001/2009-10  June 10, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 31
+Text: DBOD.AML.BC.No.111/14.01.001/2009-10  June 15, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 32
+Text: DBOD.AML.BC.No.113/14.01.001/2009-10  June 29, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 33
+Text: DBOD.AML.BC.No.38/14.01.001/2010-11  August 31, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 34
+Text: DBOD.AML.BC.No.50/14.01.001/2010-11  October 26, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 35
+Text: DBOD.AML.BC.No.65/14.01.001/2010-11  December 7, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 36
+Text: DBOD.AML.BC.No.70/14.01.001/2010-11  December 30, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 37
+Text: DBOD.AML.BC.No.77/14.01.001/2010-11 January 27, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 38
+Text: DBOD.AML.BC. No.36/14.01.001/2011-12  September 28, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 39
+Text: DBOD.AML BC.No.47/14.01.001/2011-12  November 4, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 40
+Text: DBOD. AML.BC. No.65/14.01.001/2011-12   December 19, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 41
+Text: DBOD AML BC No. 70/14.01.001/2011-12  December 30, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 42
+Text: DBOD. AML.BC. No 93/14.01.001/2011-12  April 17, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 43
+Text: DBOD. AML.BC. No 109/14.01.001/2011-12  June 8, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 44
+Text: DBOD. AML.BC. No 110/14.01.001/2011-12  June 8, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 45
+Text: DBOD.AML.BC. No. 39/14.01.001/2012-13  September 7, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 46
+Text: DBOD.AML.BC. No. 49/14.01.001/2012-13  September 7, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 47
+Text: DBOD.AML.BC. No. 65/14.01.001/2012-13 December 10, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 48
+Text: DBOD.AML.BC. No.71/14.01.001/2012-13 January 18, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 49
+Text: DBOD.AML.BC. No. 78/14.01.001/2012-13 January 29, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 98
+Clause number: 50
+Text: DBOD.AML.BC. No.87/14.01.001/2012-13 March 28, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 51
+Text: DBOD. AML.BC. No.101/14.01.001/2011-12 May 31, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 52
+Text: DBOD.AML.BC. No.29/14.01.001/2013-14  July 12, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 53
+Text: DBOD.AML.BC. No. 34/14.01.001/2013-14   July 23, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 54
+Text: DBOD.AML.BC.No.44/14.01.001/2013-14  September 2, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 55
+Text: DBOD.AML.BC.No.45/14.01.001/2013-14  September 2, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 56
+Text: DBOD. AML.BC. No. 50/14.01.001/2013-14 September 3, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 57
+Text: DBOD.AML.BC.No.63/14.01.001/2013-14 October 29, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 58
+Text: DBOD.AML.BC. No.80/14.01.001/2013-14  December 31, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 59
+Text: DBOD.AML.BC.No. 100/14.01.001/2013-14  March 4, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 60
+Text: DBOD. AML. No. 16415/14.01.001/2013-14   March 28, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 61
+Text: DBOD.AML.BC.No.103/14.01.001/2013-14  April 3, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 62
+Text: DBOD.AML.BC. No. 119/14.01.001/2013-14  June 9, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 63
+Text: DBOD. AML.BC. No.124/14.01.001/2013-14  June 26, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 64
+Text: DBOD.AML.BC.No.26/14.01.001/2014-15  July 17, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 65
+Text: DBOD.AML.BC.No. 39/14.01.001/2014-15  September 4, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 66
+Text: DBOD. AML. BC. No. 44/14.01.001/2014-15 October 21, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 67
+Text: DBR.AML.BC.No.77/14.01.001/2014-15  March 13, 2015
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 68
+Text: DBR.  AML. BC. No.104/14.01.001/ 2014-15  June 11, 2015
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 69
+Text: DBR.AML.BC.No.36/14.01.001/2015-16  August 28, 2015
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 70
+Text: DBR. AML.BC. No. 46/14.01.001/2015-16  October 29, 2015
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 71
+Text: DBR.AML.BC.No.60/14.01.001/2015-16  November 26, 2015
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 72
+Text: DBOD.NO.BC.23/21.01.001/92    September 9, 1992
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 73
+Text: DBOD.BP.BC No. 56/21.01.001/2005-06  January 23, 2006
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 74
+Text: DBOD.BP.BC.No. 50/21.01.001/2011-12  November 4, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 75
+Text: DBOD.BP.BC.No.87/21.01.001//2013-14  January 22, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 76
+Text: DBOD.No.BP.BC.110/21.02.051/98  November 18, 1998
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 99
+Clause number: 77
+Text: UBD.BPD.(PCB)Cir.No.69/14.01.062/2013-14 June 10, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 78
+Text: UBD.BPD.PCB).Cir.No.9/14.01.062/2013-14 May 26, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 79
+Text: UBD.BPD.(PCB).Cir.No.54/14.01.062/2013-14 April 7, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 80
+Text: UBD.BPD.(PCB).Cir.No.50/14.01.062/2013-14 March 6, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 81
+Text: UBD.BPD.(PCB).Cir.No.48/14.01.062/2013-14 February 18, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 82
+Text: UBD.BPD.(PCB).Cir.No.32/14.01.062/2013-14 October 22, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 83
+Text: UBD.BPD.(PCB).Cir.No.15/14.01.062/2013-14 September 17, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 84
+Text: UBD.BPD(AD).Cir.No.4/14.01.062/2013-14 September 10, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 85
+Text: UBD.BPD.(PCB).Cir.No.11/14.01.062/2013-14 September 05, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 86
+Text: UBD.BPD.(PCB).Cir.No.2/14.01.062/2013-14 July 31, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 87
+Text: UBD.BPD(PCB)Cir.No.54/14.01.062/2012-13 June 6, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 88
+Text: UBD.BPD(PCB)Cir.No.46/14.01.062/2012-13 April 03, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 89
+Text: UBD.BPD(PCB)Cir.No.39/14.01.062/2012-13 March 07, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 90
+Text: UBD.CO.PCB.Cir.No.37/14.01.062/2012-13 February 25, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 91
+Text: UBD.BPD(PCB)Cir.No.34/14.01.062/2012-13 January 28, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 92
+Text: UBD.BPD(PCB)Cir.No.28/14.01.062/2012-13 December 19, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 93
+Text: UBD.BPD.(PCB).Cir.No.14/14.01.062/2012-13 October 9, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 94
+Text: UBD.BPD.(PCB).Cir.No.8/14.01.062/2012-13 September 13, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 95
+Text: UBD.CO.BPD(PCB).No.34/12.05.001/2011-12 May 11, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 96
+Text: UBD.CO.BPD.No.24/12.05.001/2011-12 March 5, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 97
+Text: UBD.BPD.(PCB).Cir.No.20/14.01.062/2011-12 March 1, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 98
+Text: UBD.CO.BPD.No. 10/12.05.001/2011-12 November 9, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 99
+Text: UBD.BPD.PCB.No. 8/12.05.001/2011-12 November 9, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 100
+Text: UBD.CO.BPD.(PCB).Cir.No.9/14.01.062/2010-11 May 2, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 101
+Text: UBD.CO.BPD.(PCB).Cir.No.8/14.01.062/2010-11 May 2, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 102
+Text: UBD.CO.BPD.(PCB).Cir.No.7/14.01.062/2010-11 March 17, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 103
+Text: UBD.CO.BPD.(PCB)Cir.No.6/14.01.062/2010-11 March 17, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 100
+Clause number: 104
+Text: UBD.BPD (PCB) No.38/12.05.001/2010-11 March 15, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 105
+Text: UBD.BPD(PCB).No.37/12.05.001/2010-11 February 18, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 106
+Text: UBD.CO.BPD.No.35/12.05.001/2010-11 January 10, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 107
+Text: UBD.BPD.(PCB).No.32/12.05.001/2010-11 December 28, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 108
+Text: UBD.BPD.(PCB).Cir.No.17/14.01.062/2010-11 October 25, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 109
+Text: UBD.BPD.(PCB).Cir.No.12/12.05.001/2010-11 September 15, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 110
+Text: UBD.BPD.(PCB)No.11/12.05.001/2010-11 August 25, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 111
+Text: UBD.BPD.(PCB).No.10/12.05.001/2010-11 August 23, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 112
+Text: UBD.BPD.(PCB).No.9/12.05.001/2010-11 August 23, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 113
+Text: UBD.BPD.(PCB).Cir.No.7/14.01.062/2010-11 August 12, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 114
+Text: UBD.BPD(PCB).Cir.No.71/12.05.001/2009-10 June 15, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 115
+Text: UBD.BPD.CO.53/14.01.062/2009-2010 April 1, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 116
+Text: UBD. BPD. (PCB).Cir. No. 41/12.05.001/2009-10 February 3, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 117
+Text: UBD.BPD.CO.NSB1/38/1203.000/2009-10 December 23, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 118
+Text: UBD.(PCB).CO.BPD.Cir.No.36/14.01.062/2009-10 December 18, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 119
+Text: UBD.(PCB).CO.BPD.Cir.No.35/14.01.062/2009-10 December 17, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 120
+Text: UBD.(PCB).CO.BPD.Cir.No.33/14.01.062/2009-10 December 17, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 121
+Text: UBD.CO.BPD.PCB.Cir.No.23/12.05.001/2009-10 November 16, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 122
+Text: UBD.CO.BPD.PCB.Cir.No.21/12.05.001/2009-10 November 16, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 123
+Text: UBD.BPD.CO./NSB1/11/12.03.000/ 2009-10 September 29, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 124
+Text: UBD.CO.BPD.PCB.Cir.No.9/12.05.001/2009-10 September 16, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 125
+Text: UBD.CO.BPD(PCB).No.1/12.05.001/2008-09 July 2, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 126
+Text: UBD.CO.BPD.(PCB).No.32/09.39.000/2007-08 February 25, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 127
+Text: UBD.CO.BPD.(PCB).No.45/12.05.001/2006-07 May 25, 2007
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 128
+Text: UBD.BPD.Cir.No.38./09.16.100/2005-06 March 21, 2006
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 129
+Text: UBD.BPD.PCB.Cir.11/09.161.00/2005-06 August 23, 2005
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 130
+Text: UBD.PCB.Cir.No.6/09.161.00/2005-06 August 03, 2005
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 101
+Clause number: 131
+Text: UBD.PCB.Cir. 30/09.161.00/2004-05 December 15, 2004
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 132
+Text: UBD.BPD.PCB.Cir.02/09.161.00/2004-05 July 9, 2004
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 133
+Text: UBD.BPD.PCB.Cir.48/09.161.00/2003-04 May 29, 2004
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 134
+Text: UBD.No.BPD.PCB.Cir.41/09.161.00/2003-04 March 26, 2004
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 135
+Text: UBD.No.DS.PCB.Cir.17/13.01.00/2002-03 September 18, 2002
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 136
+Text: RPCD.RRB.RCB.AML.BC.No.112/07.51.018/2013-14 June 16, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 137
+Text: RPCD.RRB.RCB.AML.BC.No.111/07.51.018/2013-14 June 12, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 138
+Text: RPCD.RRB.RCB.AML.BC.No.97/07.51.018/2013-14 April 25, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 139
+Text: RPCD.RRB.RCB.AML.BC.No.92/07.51.018/2013-14 March 13, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 140
+Text: RPCD.RRB.RCB.AML.BC.No.75/07.51.018/2013-14 January 9, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 141
+Text: RPCD.CO.RRB.RCB.BC.No.48/07.51.010/2013-14 October 29, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 142
+Text: RPCD.RRB.RCB.AML.BC.No.37/07.51.018/2013-14 September 18, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 143
+Text: RPCD.RRB.RCB.AML.BC.No.31/07.51.018/2013-14 September 16, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 144
+Text: RPCD.RRB.RCB.AML.BC.No.32/07.51.018/2013-14 September 10, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 145
+Text: RPCD.RRB.RCB.BC.No.84/07.51.018/2013-14 July 25, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 146
+Text: RPCD.RCB.RRB.AML.BC.No.76/07.51.018/2012-13 June 4, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 147
+Text: RPCD.RCB.RRB.AML.BC.No.71/07.51.018/2012-13 April 1, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 148
+Text: RPCD.RRB.RCB.BC.No.63/07.51.018/2012-13 January 30, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 149
+Text: RPCD.RRB.RCB.BC.No.59/07.51.018/2012-13 January 22, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 150
+Text: RPCD.CO.RRB.RCB.AML.No.6097/7.51.018/2012-13 December 13, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 151
+Text: RPCD.CO.RRB.RCB.AML.BC.No.36/03.05.33(E)/2012- October 15, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 152
+Text: RPCD.CO.RRB.RCB.AML.BC.No.29/03.05.33(E)/2012- September 18, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 153
+Text: RPCD.CO.RRB.RCB.AML.BC.No.82/03.05.33(E)/2011- June 11, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 154
+Text: RPCD.CO.RRB.RCB.AML.BC.No.81/07.40.00/2011-12 June 11, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 155
+Text: RPCD.CO.RRB.RCB.AML.BC.No.70/07.40.00/2011-12 April 18, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 156
+Text: RPCD.CO.RCB.AML.BC.No.52/07.40.00/2011-12 January 4, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 157
+Text: RPCD.CO.RRB.AML.BC.No.51/03.05.33(E)/2011-12 January 2, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 102
+Clause number: 158
+Text: RPCD.CO.RCB.AML.BC.No.50/07.40.00/2011-12 December 30, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 159
+Text: RPCD.CO.RRB.AML.BC.No.46/03.05.33(E)/2011-12 December 21, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 160
+Text: RPCD.CO.RRB.AML.BC.NO.31/03.05.33(E)/2011-12 November 16, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 161
+Text: RPCD.CO.RCB.AML.BC.No.23/07.40.00/2011-12 October 17, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 162
+Text: RPCD.CO.RRB.AML.BC.No.21/03.05.33(E)/2011-12 October 13,2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 163
+Text: RPCD.CO.RRB.AML.BC.No.15/03.05.33(E)/2011-12 August 8, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 164
+Text: RPCD.CO.RCB.AML.BC.No.63/07.40.00/2010-11 April 26, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 165
+Text: RPCD.CO.RCB.AML.BC.No.50/07.40.00/2010-11 February 2, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 166
+Text: RPCD.CO.RRB.AML.BC.No.46/03.05.33(E)/2010-11 January 12, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 167
+Text: RPCD.CO.RCB.AML.BC.No.39/07.40.00/2010-11 December 27, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 168
+Text: RPCD.CO.RRB.AML.BC.No.40/03.05.33(E)/2010-11 December 24, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 169
+Text: RPCD.CO.RCB.AML.BC.No.37/07.40.00/2010-11 December 10, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 170
+Text: RPCD.CO.RRB.AML.BC.No.31/03.05.33(E)/2010-11 December 6, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 171
+Text: RPCD.CO.RF.AML.BC.No.20/07.40.00/2010-11 September 13, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 172
+Text: RPCD.CO.RRB.AML.BC.No.19/03.05.33(E)/2010-11 September 9, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 173
+Text: RPCD.CO.RF.AML.BC.No.12/4007.40.00/2010-11 July 20, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 174
+Text: RPCD.CO.RRB.AML.BC.No.13/03.05.33(E)/2010-11 July 22, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 175
+Text: RPCD.CO.RF.AML.BC.No.11/07.40.00/2010-11 July 20, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 176
+Text: RPCD.CO.RF.AML.BC.No.89/07.40.00/2009-10 June 25, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 177
+Text: RPCD.CORRB.AML.BC.No.87/03.05.33(E)/2009-10 June 23, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 178
+Text: RPCD.CO.RF.AML.BC.No.88/07.40.00/2009-10 June 25, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 179
+Text: RPCD.CO.RRB.AML.BC.No.86/03.05.33(E)/2009-10 June 21, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 180
+Text: RPCD.CO.RF.AML.BC.No.84/07.40.00/2009-10 May 14, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 181
+Text: RPCD.CO.RF.AML.BC.No.83/07.40.00/2009-10 May 12, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 182
+Text: RPCD.CO.RRB.AML.No.67/03.05.33(E)/2009-10 April 9, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 183
+Text: RPCD.CO.RF.AML.BC.No.83/07.40.00/2009-10 March 3, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 184
+Text: RPCD.CO.RRB.No.39/03.05.33(E)/2009-10 November 5, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 103
+Clause number: 185
+Text: RPCD.CO.RF.AML.BC.No.34/07.40.00/2009-10 October 29, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 186
+Text: RPCD.CO.RF.AML.BC.No.28/07.40.00/2009-10 September 30, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 187
+Text: RPCD.CO.RRB.BC.No.27/03.05.33(E)/2009-10 September 29, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 188
+Text: RPCD.CO.RCB.AML.BC.No.81/07.40.00/2007-08 June 25, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 189
+Text: RPCD.CO.RRB.No.BC.77/03.05.33(E)/2007-08 June 18, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 190
+Text: RPCD.CO.RF.AML.BC.No.51/07.40.00/2007-08 February 28, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 191
+Text: RPCD.CO.RRB.No.BC.50/03.05.33(E)/2007-08 February 27, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 192
+Text: RPCD.CO.RRB.AML.BC.No.98/03.05.28-A/2006-07 May 21, 2007
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 193
+Text: RPCD.CO.RF.AML.BC.No.96/07.40.00/2006-07 May 18, 2007
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 194
+Text: RPCD.CO.RRB.AML.BC.68/03.05.33(E)/2005-06 March 9, 2006
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 195
+Text: RPCD.CO.RF.AML.BC.No.65/07.40.00/2005-06 March 3, 2006
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 196
+Text: RPCD.No.RRB.BC.33/03.05.33(E)/2005-06 August 23, 2005
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 197
+Text: RPCD.RF.AML.BC.No.30/07.40.00/2005-06 August 23, 2005
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 198
+Text: RPCD.AML.BC.No.80/07.40.00/2004-05 February 18, 2005
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 199
+Text: RPCD.No.RRB.BC.81/03.05.33 (E)/2004-05 February 18, 2005
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 200
+Text: DNBS (PD) CC.No.46/02.02(RNBC)/2004-05 December 30, 2004
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 201
+Text: DNBS(PD). CC 48/10.42/2004-05 February 21, 2005
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 202
+Text: DNBS(PD).CC No. 58/10.42/2005-06 October 11, 2005
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 203
+Text: DNBS.PD. CC No. 64/03.10.042/2005-06 March 7, 2006
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 204
+Text: DNBS (PD). CC 113/03.10.042/2007- 08 April 23, 2008
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 205
+Text: DNBS (PD). CC 163/03.10.042/2009-10 November 13, 2009 205A   DNBS.(PD).CC.164/03.10.042/2009-10   November 13, 2009
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 206
+Text: DNBS (PD).CC. No 166/03.10.42/2009-10 December 2, 2009 206A DNBS.(PD).CC.No.171/03.10.42/2009-10 April 23, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 207
+Text: DNBS. (PD) CC No 192/03.10.42/2010-11 August 9, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 208
+Text: DNBS. (PD) CC No 193/03.10.42/2010-11 August 9, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 209
+Text: DNBS (PD).CC. No 201/03.10.42/2010-11 September 22,2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 104
+Clause number: 210
+Text: DNBS (PD).CC. No 202/03.10.42/2010-11 October 4, 2010
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 211
+Text: DNBS(PD).CC.No 209/03.10.42/2010-11 January 28, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 212
+Text: DNBS(PD).CC.No 210/03.10.42/2010-11 February 14, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 213
+Text: DNBS.(PD)CC No 212/03.10.42/2010-11 March 8, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 214
+Text: DNBS(PD).CC. No. 216/03.10.42/2010-11 May 2, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 215
+Text: DNBS(PD).CC.No 218/03.10.42/2010-11 May 4, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 216
+Text: DNBS.(PD)CC No 215/03.10.42/2010-11 April 5, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 217
+Text: DNBS (PD).CC. No 242/03.10.42/2011-12 September 15, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 218
+Text: DNBS (PD).CC. No 244/03.10.42/2011-12 September 22, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 219
+Text: DNBS (PD).CC. No 251/03.10.42/2011-12 December 26, 2011
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 220
+Text: DNBS (PD).CC. No 257/03.10.42/2011-12 March 14, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 221
+Text: DNBS (PD).CC. No 264/03.10.42/2011-12 March 21, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 222
+Text: DNBS(PD).CC. No.270/03.10.42/2011-12 April 4, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 223
+Text: DNBS (PD).CC. No 275/03.10.42/2011-12 May 29, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 224
+Text: DNBS (PD).CC. No 294/03.10.42/2012-13 July 5, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 225
+Text: DNBS (PD).CC. No 295/03.10.42/2012-13 July 11, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 226
+Text: DNBS (PD).CC. No 296/03.10.42/2012-13 July 11, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 227
+Text: DNBS (PD).CC. No 298/03.10.42/2012-13 July 26, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 228
+Text: DNBS (PD).CC. No 302/03.10.42/2012-13 September 7, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 229
+Text: DNBS (PD).CC. No 304/03.10.42/2012-13 September 17, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 230
+Text: DNBS (PD).CC. No 305/03.10.42/2012-13 October 3, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 231
+Text: DNBS (PD).CC. No 306/03.10.42/2012-13 October 3, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 232
+Text: DNBS (PD).CC. No 310/03.10.42/2012-13 November 22, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 233
+Text: DNBS (PD).CC. No 313/03.10.42/2012-13 December 10, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 234
+Text: DNBS (PD).CC. No 318/03.10.42/2012-13 December 28, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 235
+Text: DNBS (PD).CC. No 319/03.10.42/2012-13 December 28, 2012
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 236
+Text: DNBS (PD).CC. No 321/03.10.42/2012-13 February 27, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 105
+Clause number: 237
+Text: DNBS (PD).CC. No 323/03.10.42/2012-13 April 18, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 238
+Text: DNBS (PD).CC. No 324/03.10.42/2012-13 May 2, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 239
+Text: DNBS (PD).CC. No 325/03.10.42/2012-13 May 3, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 240
+Text: DNBS(PD).CC.No.351/03.10.42/2013-14 July 4, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 241
+Text: DNBS (PD).CC. No 352/03.10.42/2013-14 July 23, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 242
+Text: DNBS(PD).CC.No 357/03.10.42/2013-14 October 3, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 243
+Text: DNBS(PD).CC NO 358/03.10.42/2013-14 October 3, 2013
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 244
+Text: DNBS(PD).CC.No.364/03.10.42/2013-14 January 1, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 245
+Text: DNBS(PD).CC.No.366/03.10.42/2013-14 January 10, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 246
+Text: DNBS (PD).CC. No 370/03.10.42/2013-14 March 19, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 247
+Text: DNBS(PD).CC.No.375/03.10.42/2013-14 April 22 , 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 248
+Text: DNBS (PD).CC. No 401/03.10.42/2014-15 July 25 , 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 249
+Text: DNBS (PD).CC. No 402/03.10.42/2014-15 August 1, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 250
+Text: DNBS (PD).CC. No 404/03.10.42/2014-15 August 1, 2014
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 251
+Text: DNBR.CC.PD.No.010/03.10.01/2014-15 January 9, 2015
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 252
+Text: DNBR(PD).CC.No.034/03.10.42/2014-15 April 30, 2015
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 106
+Clause number: 253
+Text: DBOD.No.IBS.1816/23.67.001/98-99  February 4, 1999
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 107
+Clause number: 1
+Text: DBOD.BP.BC.57/21.01.001/95 – Paragraph 2(b)  May 4, 1995
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 107
+Clause number: 2
+Text: DBS.FGV.BC.56.23.04.001/98-99 Paragraph “(b) Concept of "Know Your Customer" (para. 9.2)” June 21, 1999 Sr. No. Circular No. Date
+------------------------------------------------------------
+Source: RBI-KYC-MD-2016
+Page: 107
+Clause number: 1
+Text: DBR.AML.BC.No.16/14.08.001/2015-16 July 1, 2015
+------------------------------------------------------------
