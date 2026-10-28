@@ -52,3 +52,21 @@ def test_missing_compliance_check_returns_404():
     )
 
     assert response.status_code == 404
+
+
+def test_assessment_requires_manual_review_for_described_evidence():
+    response = client.post(
+        "/compliance-checks/2/assess",
+        json={
+            "assessment_status": "supported",
+            "assessment_notes": "Testing assessment integration.",
+        },
+    )
+
+    assert response.status_code == 200
+
+    data = response.json()
+
+    assert data["assessment_status"] == "requires_manual_review"
+    assert data["automated_legal_decision"] is False
+    assert "source document" in data["assessment_notes"]

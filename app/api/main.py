@@ -1,13 +1,30 @@
+
 import json
 from pathlib import Path
-from sqlalchemy import select
-from app.db.models import RegulatoryRequirement
-from app.db.session import SessionLocal
+from typing import Literal
+
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-from app.db.models import ComplianceCheck
+from sqlalchemy import select
+
+from app.compliance.evidence_assessment import (
+    assess_evidence_description,
+)
 from app.core.config import settings
-from typing import Literal
+from app.db.models import ComplianceCheck, RegulatoryRequirement
+from app.db.session import SessionLocal
+
+
+SUMMARY_FILE = Path(
+    "data/regulatory/rbi_kyc_footnote_validation_summary.json"
+)
+
+
+app = FastAPI(
+    title=settings.app_name,
+    version=settings.app_version,
+    description="Evidence-driven regulatory compliance auditing platform.",
+)
 
 
 class ComplianceCheckRequest(BaseModel):
@@ -22,16 +39,13 @@ class ComplianceCheckRequest(BaseModel):
     assessment_notes: str | None = None
 
 
-SUMMARY_FILE = Path(
-    "data/regulatory/rbi_kyc_footnote_validation_summary.json"
-)
-
-
-app = FastAPI(
-    title=settings.app_name,
-    version=settings.app_version,
-    description="Evidence-driven regulatory compliance auditing platform.",
-)
+class EvidenceAssessmentRequest(BaseModel):
+    assessment_status: Literal[
+        "supported",
+        "insufficient_evidence",
+        "requires_manual_review",
+    ]
+    assessment_notes: str
 
 
 @app.get("/")
@@ -69,6 +83,7 @@ def footnote_validation_summary():
             detail="Unable to read the footnote validation summary.",
         )
 
+
 @app.get("/requirements")
 def list_requirements():
     session = SessionLocal()
@@ -77,8 +92,9 @@ def list_requirements():
         requirements = session.scalars(
             select(RegulatoryRequirement)
             .where(
-                RegulatoryRequirement.requirement_identifier
-                .like("RBI-KYC-MD-2016-%")
+                RegulatoryRequirement.requirement_identifier.like(
+                    "RBI-KYC-MD-2016-%"
+                )
             )
             .order_by(RegulatoryRequirement.id)
         ).all()
@@ -102,6 +118,7 @@ def list_requirements():
 
     finally:
         session.close()
+
 
 @app.post("/compliance-checks")
 def create_compliance_check(request: ComplianceCheckRequest):
@@ -145,6 +162,7 @@ def create_compliance_check(request: ComplianceCheckRequest):
     finally:
         session.close()
 
+
 @app.get("/compliance-checks")
 def list_compliance_checks():
     session = SessionLocal()
@@ -165,9 +183,7 @@ def list_compliance_checks():
                     "evidence_description": (
                         check.evidence_description
                     ),
-                    "assessment_status": (
-                        check.assessment_status
-                    ),
+                    "assessment_status": check.assessment_status,
                     "assessment_notes": check.assessment_notes,
                     "created_at": check.created_at,
                 }
@@ -198,8 +214,7 @@ def get_requirement_detail(requirement_id: int):
         checks = session.scalars(
             select(ComplianceCheck)
             .where(
-                ComplianceCheck.requirement_id
-                == requirement_id
+                ComplianceCheck.requirement_id == requirement_id
             )
             .order_by(ComplianceCheck.id)
         ).all()
@@ -222,9 +237,7 @@ def get_requirement_detail(requirement_id: int):
                     "evidence_description": (
                         check.evidence_description
                     ),
-                    "assessment_status": (
-                        check.assessment_status
-                    ),
+                    "assessment_status": check.assessment_status,
                     "assessment_notes": check.assessment_notes,
                     "created_at": check.created_at,
                 }
@@ -234,15 +247,6 @@ def get_requirement_detail(requirement_id: int):
 
     finally:
         session.close()
-
-
-class EvidenceAssessmentRequest(BaseModel):
-    assessment_status: Literal[
-        "supported",
-        "insufficient_evidence",
-        "requires_manual_review",
-    ]
-    assessment_notes: str
 
 
 @app.post("/compliance-checks/{check_id}/assess")
@@ -261,8 +265,15 @@ def assess_compliance_check(
                 detail="Compliance check not found.",
             )
 
-        check.assessment_status = request.assessment_status
-        check.assessment_notes = request.assessment_notes
+        assessment = assess_evidence_description(
+            check.evidence_description
+        )
+
+        check.assessment_status = assessment.status
+        check.assessment_notes = (
+            f"{assessment.explanation}\n"
+            f"Reviewer notes: {request.assessment_notes}"
+        )
 
         session.commit()
         session.refresh(check)
@@ -275,7 +286,9 @@ def assess_compliance_check(
             "assessment_status": check.assessment_status,
             "assessment_notes": check.assessment_notes,
             "created_at": check.created_at,
-            "automated_legal_decision": False,
+            "automated_legal_decision": (
+                assessment.automated_legal_decision
+            ),
         }
 
     except Exception:
@@ -284,4 +297,3 @@ def assess_compliance_check(
 
     finally:
         session.close()
-

@@ -1,0 +1,42 @@
+
+from dataclasses import dataclass
+from typing import Literal
+
+
+AssessmentStatus = Literal[
+    "supported",
+    "insufficient_evidence",
+    "requires_manual_review",
+]
+
+
+@dataclass(frozen=True)
+class EvidenceAssessment:
+    status: AssessmentStatus
+    explanation: str
+    automated_legal_decision: bool = False
+
+
+def assess_evidence_description(
+    evidence_description: str,
+) -> EvidenceAssessment:
+    """Classify an evidence description for workflow triage only."""
+    description = evidence_description.strip()
+
+    if not description:
+        return EvidenceAssessment(
+            status="insufficient_evidence",
+            explanation=(
+                "No evidence description was provided. "
+                "Obtain evidence before assessment."
+            ),
+        )
+
+    return EvidenceAssessment(
+        status="requires_manual_review",
+        explanation=(
+            "A description alone cannot verify the underlying evidence. "
+            "A reviewer must inspect the source document and compare it "
+            "with the applicable requirement."
+        ),
+    )
