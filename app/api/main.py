@@ -109,6 +109,8 @@ def list_requirements():
                         item.requirement_identifier
                     ),
                     "clause_reference": item.clause_reference,
+                    "source_page": item.source_page,
+                    "source_line": item.source_line,
                     "original_text": item.original_text,
                     "category": item.category,
                 }

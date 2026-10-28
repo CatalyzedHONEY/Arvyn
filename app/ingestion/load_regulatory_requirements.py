@@ -67,6 +67,8 @@ def main():
                 requirement_identifier=requirement_identifier,
                 document_id=document.id,
                 clause_reference=clause_reference,
+                source_page=candidate["source_page"],
+                source_line=candidate["source_line"],
                 original_text=candidate["opening_text"],
                 normalized_text=None,
                 category="unclassified",

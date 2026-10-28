@@ -60,6 +60,13 @@ class RegulatoryRequirement(Base):
     )
 
     clause_reference: Mapped[str] = mapped_column(String(200))
+    source_page: Mapped[int | None] = mapped_column(
+        nullable=True,
+    )
+
+    source_line: Mapped[int | None] = mapped_column(
+        nullable=True,
+    )
     original_text: Mapped[str] = mapped_column(Text)
 
     normalized_text: Mapped[str | None] = mapped_column(
