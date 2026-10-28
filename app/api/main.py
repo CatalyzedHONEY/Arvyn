@@ -40,11 +40,6 @@ class ComplianceCheckRequest(BaseModel):
 
 
 class EvidenceAssessmentRequest(BaseModel):
-    assessment_status: Literal[
-        "supported",
-        "insufficient_evidence",
-        "requires_manual_review",
-    ]
     assessment_notes: str
 
 

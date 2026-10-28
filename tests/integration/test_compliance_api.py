@@ -58,7 +58,6 @@ def test_assessment_requires_manual_review_for_described_evidence():
     response = client.post(
         "/compliance-checks/2/assess",
         json={
-            "assessment_status": "supported",
             "assessment_notes": "Testing assessment integration.",
         },
     )
