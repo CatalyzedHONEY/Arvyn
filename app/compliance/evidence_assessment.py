@@ -1,4 +1,3 @@
-
 from dataclasses import dataclass
 from typing import Literal
 
@@ -28,7 +27,8 @@ def assess_evidence_description(
             status="insufficient_evidence",
             explanation=(
                 "No evidence description was provided. "
-                "Obtain evidence before assessment."
+                "Next steps: attach or identify the source document, "
+                "describe the evidence, and submit it for review."
             ),
         )
 
@@ -36,7 +36,9 @@ def assess_evidence_description(
         status="requires_manual_review",
         explanation=(
             "A description alone cannot verify the underlying evidence. "
-            "A reviewer must inspect the source document and compare it "
-            "with the applicable requirement."
+            "Next steps: inspect the source document, verify its "
+            "authenticity and relevance, and compare its contents "
+            "with the applicable requirement. Record the reviewer's "
+            "findings before deciding the compliance outcome."
         ),
     )
