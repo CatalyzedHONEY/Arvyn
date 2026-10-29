@@ -177,6 +177,26 @@ def list_compliance_checks():
                 {
                     "id": check.id,
                     "requirement_id": check.requirement_id,
+                    "requirement_identifier": (
+                        check.requirement.requirement_identifier
+                        if check.requirement
+                        else None
+                    ),
+                    "requirement_text": (
+                        check.requirement.original_text
+                        if check.requirement
+                        else None
+                    ),
+                    "requirement_clause": (
+                        check.requirement.clause_reference
+                        if check.requirement
+                        else None
+                    ),
+                    "requirement_source_page": (
+                        check.requirement.source_page
+                        if check.requirement
+                        else None
+                    ),
                     "evidence_description": (
                         check.evidence_description
                     ),
@@ -190,12 +210,9 @@ def list_compliance_checks():
 
     finally:
         session.close()
-
-
 @app.get("/requirements/{requirement_id}")
 def get_requirement_detail(requirement_id: int):
     session = SessionLocal()
-
     try:
         requirement = session.get(
             RegulatoryRequirement,
@@ -246,8 +263,6 @@ def get_requirement_detail(requirement_id: int):
 
     finally:
         session.close()
-
-
 @app.post("/compliance-checks/{check_id}/assess")
 def assess_compliance_check(
     check_id: int,

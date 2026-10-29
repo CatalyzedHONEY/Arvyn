@@ -109,3 +109,5 @@ class ComplianceCheck(Base):
         DateTime(timezone=True),
         server_default=func.now(),
     )
+
+    requirement: Mapped["RegulatoryRequirement"] = relationship()

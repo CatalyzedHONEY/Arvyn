@@ -243,11 +243,27 @@ elif page == "Human Review":
                         check.get("assessment_status", "Unknown")
                     )
 
+                    st.write("**Regulatory requirement**")
+                    st.write(
+                        check.get("requirement_text")
+                        or "Requirement text unavailable."
+                    )
+
+                    st.caption(
+                        f"Identifier: "
+                        f"{check.get('requirement_identifier') or 'Unknown'}"
+                        f" | Clause: "
+                        f"{check.get('requirement_clause') or 'Unknown'}"
+                        f" | Source page: "
+                        f"{check.get('requirement_source_page') or 'Unknown'}"
+                    )
+
                     st.write("**Evidence description**")
                     st.write(
                         check.get("evidence_description")
                         or "No description provided."
                     )
+
 
                     st.write("**Review notes**")
                     st.write(
