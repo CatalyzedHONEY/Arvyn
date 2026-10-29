@@ -9,6 +9,7 @@ from sqlalchemy import select
 
 from app.compliance.evidence_assessment import (
     assess_evidence_description,
+    suggest_requirement_matches,
 )
 from app.core.config import settings
 from app.db.models import ComplianceCheck, RegulatoryRequirement
@@ -308,6 +309,52 @@ def assess_compliance_check(
     except Exception:
         session.rollback()
         raise
+
+    finally:
+        session.close()
+
+@app.post("/requirements/match")
+def match_requirements(request: EvidenceAssessmentRequest):
+    session = SessionLocal()
+
+    try:
+        requirements = session.scalars(
+            select(RegulatoryRequirement).order_by(
+                RegulatoryRequirement.id
+            )
+        ).all()
+
+        candidates = [
+            {
+                "id": item.id,
+                "requirement_identifier": item.requirement_identifier,
+                "original_text": item.original_text,
+            }
+            for item in requirements
+        ]
+
+        matches = suggest_requirement_matches(
+            request.assessment_notes,
+            candidates,
+        )
+
+        return {
+            "message": "Candidate matches for human review only.",
+            "automated_legal_decision": False,
+            "count": len(matches),
+            "matches": [
+                {
+                    "requirement_id": match.requirement_id,
+                    "requirement_identifier": (
+                        match.requirement_identifier
+                    ),
+                    "requirement_text": match.requirement_text,
+                    "similarity_score": match.score,
+                    "review_required": match.review_required,
+                }
+                for match in matches
+            ],
+        }
 
     finally:
         session.close()

@@ -1,4 +1,5 @@
 from dataclasses import dataclass
+import re
 from typing import Literal
 
 
@@ -14,6 +15,15 @@ class EvidenceAssessment:
     status: AssessmentStatus
     explanation: str
     automated_legal_decision: bool = False
+
+
+@dataclass(frozen=True)
+class RequirementMatch:
+    requirement_id: int
+    requirement_identifier: str
+    requirement_text: str
+    score: float
+    review_required: bool = True
 
 
 def assess_evidence_description(
@@ -42,3 +52,58 @@ def assess_evidence_description(
             "findings before deciding the compliance outcome."
         ),
     )
+
+
+def _normalise_text(text: str) -> set[str]:
+    """Extract simple, normalised words for candidate matching."""
+    return {
+        word
+        for word in re.findall(r"\b[a-z0-9]+\b", text.lower())
+        if len(word) > 1
+    }
+
+
+def suggest_requirement_matches(
+    evidence_description: str,
+    requirements: list[dict],
+    limit: int = 5,
+) -> list[RequirementMatch]:
+    """Rank possible requirement matches; never determine compliance."""
+    evidence_words = _normalise_text(evidence_description)
+
+    if not evidence_words or limit <= 0:
+        return []
+
+    matches = []
+
+    for requirement in requirements:
+        requirement_text = str(requirement.get("original_text") or "")
+        requirement_words = _normalise_text(requirement_text)
+
+        if not requirement_words:
+            continue
+
+        overlap = evidence_words & requirement_words
+        score = len(overlap) / len(evidence_words | requirement_words)
+
+        if score <= 0:
+            continue
+
+        matches.append(
+            RequirementMatch(
+                requirement_id=int(requirement["id"]),
+                requirement_identifier=str(
+                    requirement.get("requirement_identifier") or ""
+                ),
+                requirement_text=requirement_text,
+                score=round(score, 4),
+            )
+        )
+
+    return sorted(
+        matches,
+        key=lambda match: (
+            -match.score,
+            match.requirement_id,
+        ),
+    )[:limit]

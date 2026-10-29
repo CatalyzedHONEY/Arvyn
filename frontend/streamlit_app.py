@@ -58,6 +58,7 @@ with st.sidebar:
             "Dashboard",
             "Regulatory Requirements",
             "Evidence & Checks",
+            "Evidence-to-Requirement Matching",
             "Human Review",
         ],
     )
@@ -184,7 +185,71 @@ elif page == "Regulatory Requirements":
             st.info("No requirements match your search.")
 
 
+elif page == "Evidence-to-Requirement Matching":
+    st.write(
+        "Find potentially relevant regulatory requirements "
+        "for human review."
+    )
 
+    evidence_description = st.text_area(
+        "Evidence description",
+        placeholder=(
+            "Example: Customer identity verification records "
+            "are maintained and reviewed."
+        ),
+    )
+
+    if st.button("Find candidate requirements"):
+        if not evidence_description.strip():
+            st.warning("Please enter an evidence description.")
+        else:
+            try:
+                response = httpx.post(
+                    f"{API_BASE_URL}/requirements/match",
+                    json={"assessment_notes": evidence_description},
+                    timeout=10.0,
+                )
+                response.raise_for_status()
+                result = response.json()
+
+                st.info(
+                    "These are preliminary text-matching suggestions. "
+                    "A human reviewer must verify their relevance."
+                )
+
+                st.write(
+                    "Automated legal decision:",
+                    result.get("automated_legal_decision", False),
+                )
+
+                matches = result.get("matches", [])
+                st.write(f"Candidate requirements: {len(matches)}")
+
+                if matches:
+                    for index, item in enumerate(matches, start=1):
+                        with st.expander(
+                            f"{index}. {item.get('requirement_identifier', 'Unknown requirement')}"
+                        ):
+                            st.write("**Requirement text**")
+                            st.write(item.get("requirement_text", "Unavailable"))
+
+                            st.write(
+                                "**Similarity score:**",
+                                item.get("similarity_score", 0),
+                            )
+
+                            st.write(
+                                "**Human review required:**",
+                                item.get("review_required", True),
+                            )
+                else:
+                    st.warning(
+                        "No text-overlap candidates found. "
+                        "This does not establish that no requirement applies."
+                    )
+
+            except httpx.HTTPError as exc:
+                st.error(f"Could not match requirements: {exc}")
 
 elif page == "Evidence & Checks":
     st.write("Review compliance checks and their supporting evidence.")
