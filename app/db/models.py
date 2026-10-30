@@ -111,3 +111,36 @@ class ComplianceCheck(Base):
     )
 
     requirement: Mapped["RegulatoryRequirement"] = relationship()
+
+
+class HumanReview(Base):
+    __tablename__ = "human_reviews"
+
+    id: Mapped[int] = mapped_column(primary_key=True, index=True)
+
+    compliance_check_id: Mapped[int] = mapped_column(
+        ForeignKey("compliance_checks.id"),
+        index=True,
+    )
+
+    decision: Mapped[str] = mapped_column(
+        String(50),
+        nullable=False,
+    )
+
+    reviewer_name: Mapped[str] = mapped_column(
+        String(200),
+        nullable=False,
+    )
+
+    reviewer_notes: Mapped[str] = mapped_column(
+        Text,
+        nullable=False,
+    )
+
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        server_default=func.now(),
+    )
+
+    compliance_check: Mapped["ComplianceCheck"] = relationship()

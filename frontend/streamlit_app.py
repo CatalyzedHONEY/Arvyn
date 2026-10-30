@@ -1,4 +1,4 @@
-
+﻿
 import streamlit as st
 import httpx
 
@@ -20,7 +20,7 @@ def fetch_api_data(endpoint: str):
 
 st.set_page_config(
     page_title="Arvyn | Compliance Intelligence",
-    page_icon="🛡️",
+    page_icon="ðŸ›¡ï¸",
     layout="wide",
 )
 
@@ -48,7 +48,7 @@ st.markdown(
 )
 
 with st.sidebar:
-    st.markdown("# 🛡️ Arvyn")
+    st.markdown("# ðŸ›¡ï¸ Arvyn")
     st.caption("Compliance Intelligence")
     st.divider()
 
@@ -64,7 +64,7 @@ with st.sidebar:
     )
 
     st.divider()
-    st.caption("MVP • Human-led compliance decisions")
+    st.caption("MVP â€¢ Human-led compliance decisions")
 
 st.markdown(
     """
@@ -138,7 +138,7 @@ elif page == "Regulatory Requirements":
         requirements = requirements_data.get("requirements", [])
 
         st.caption(
-            f"Showing {len(requirements)} requirements · "
+            f"Showing {len(requirements)} requirements Â· "
             f"Validation status: {requirements_data.get('validation_status', 'Unknown')}"
         )
 
@@ -164,26 +164,37 @@ elif page == "Regulatory Requirements":
 
         st.caption(f"{len(filtered)} matching requirements")
 
+
         if filtered:
-            st.dataframe(
-                [
-                    {
-                        "ID": item.get("id"),
-                        "Requirement": item.get("requirement_identifier"),
-                        "Clause": item.get("clause_reference"),
-                        "Category": item.get("category"),
-                        "Source page": item.get("source_page"),
-                        "Source line": item.get("source_line"),
-                        "Text": item.get("original_text"),
-                    }
-                    for item in filtered
-                ],
-                use_container_width=True,
-                hide_index=True,
-            )
+            for item in filtered:
+                identifier = item.get(
+                    "requirement_identifier",
+                    "Unknown requirement",
+                )
+
+                with st.expander(
+                    f"{identifier} â€” "
+                    f"Clause: {item.get('clause_reference') or 'Unknown'}"
+                ):
+                    st.write("**Requirement text**")
+                    st.write(
+                        item.get("original_text")
+                        or "No requirement text available."
+                    )
+
+                    st.write("**Source details**")
+                    st.write(f"ID: {item.get('id', 'Unknown')}")
+                    st.write(
+                        f"Category: {item.get('category') or 'Unknown'}"
+                    )
+                    st.write(
+                        f"Source page: {item.get('source_page') or 'Unknown'}"
+                    )
+                    st.write(
+                        f"Source line: {item.get('source_line') or 'Unknown'}"
+                    )
         else:
             st.info("No requirements match your search.")
-
 
 elif page == "Evidence-to-Requirement Matching":
     st.write(
@@ -206,7 +217,7 @@ elif page == "Evidence-to-Requirement Matching":
             try:
                 response = httpx.post(
                     f"{API_BASE_URL}/requirements/match",
-                    json={"assessment_notes": evidence_description},
+                    json={"evidence_description": evidence_description},
                     timeout=10.0,
                 )
                 response.raise_for_status()
@@ -273,8 +284,9 @@ elif page == "Evidence & Checks":
             st.info("No compliance checks found.")
 
 
+
 elif page == "Human Review":
-    st.write("Inspect evidence assessments and review their status.")
+    st.write("Inspect evidence assessments and record human review decisions.")
 
     checks_data, checks_error = fetch_api_data("/compliance-checks")
 
@@ -283,73 +295,146 @@ elif page == "Human Review":
     else:
         checks = checks_data.get("compliance_checks", [])
 
-        if not checks:
-            st.info("No assessment records are available yet.")
-        else:
-            pending = [
-                check for check in checks
-                if str(check.get("assessment_status", "")).lower()
-                == "requires_manual_review"
-            ]
+        st.subheader("Pending human reviews")
 
-            st.metric("Awaiting human review", len(pending))
-            st.caption(
-                "These records require human inspection. "
-                "Arvyn does not automatically determine compliance."
-            )
+        pending = [
+            check for check in checks
+            if str(check.get("assessment_status", "")).lower()
+            == "requires_manual_review"
+        ]
 
-            for check in pending:
-                with st.expander(
-                    f"Check #{check.get('id', 'Unknown')} — "
-                    f"Requirement #{check.get('requirement_id', 'Unknown')}"
-                ):
-                    st.write("**Assessment status**")
-                    st.warning(
-                        check.get("assessment_status", "Unknown")
-                    )
+        st.metric("Awaiting human review", len(pending))
 
-                    st.write("**Regulatory requirement**")
-                    st.write(
-                        check.get("requirement_text")
-                        or "Requirement text unavailable."
-                    )
+        if not pending:
+            st.info("No assessments are currently awaiting human review.")
 
-                    st.caption(
-                        f"Identifier: "
-                        f"{check.get('requirement_identifier') or 'Unknown'}"
-                        f" | Clause: "
-                        f"{check.get('requirement_clause') or 'Unknown'}"
-                        f" | Source page: "
-                        f"{check.get('requirement_source_page') or 'Unknown'}"
-                    )
+        for check in pending:
+            check_id = check.get("id")
 
-                    st.write("**Evidence description**")
-                    st.write(
-                        check.get("evidence_description")
-                        or "No description provided."
-                    )
-
-
-                    st.write("**Review notes**")
-                    st.write(
-                        check.get("assessment_notes")
-                        or "No review notes available."
-                    )
-
-            other_checks = [
-                check for check in checks
-                if str(check.get("assessment_status", "")).lower()
-                != "requires_manual_review"
-            ]
-
-            if other_checks:
-                st.subheader("Other assessment records")
-                st.dataframe(
-                    other_checks,
-                    width="stretch",
-                    hide_index=True,
+            with st.expander(
+                f"Check #{check_id} â€” "
+                f"Requirement #{check.get('requirement_id', 'Unknown')}"
+            ):
+                st.write("**Regulatory requirement**")
+                st.write(
+                    check.get("requirement_text")
+                    or "Requirement text unavailable."
                 )
 
+                st.caption(
+                    f"Identifier: {check.get('requirement_identifier', 'Unknown')} "
+                    f"| Source page: {check.get('requirement_source_page', 'Unknown')}"
+                )
+
+                st.write("**Evidence description**")
+                st.write(check.get("evidence_description", "Unavailable"))
+
+                st.write("**Assessment notes**")
+                st.write(
+                    check.get("assessment_notes")
+                    or "No assessment notes available."
+                )
+
+                st.divider()
+                st.write("### Record human decision")
+
+                with st.form(f"human_review_form_{check_id}"):
+                    decision = st.selectbox(
+                        "Review decision",
+                        [
+                            "supported",
+                            "not_supported",
+                            "additional_evidence_required",
+                        ],
+                    )
+
+                    reviewer_name = st.text_input(
+                        "Reviewer name",
+                        placeholder="Enter reviewer name",
+                    )
+
+                    reviewer_notes = st.text_area(
+                        "Reviewer notes",
+                        placeholder="Explain your findings and supporting reasons...",
+                    )
+
+                    submitted = st.form_submit_button("Submit human review")
+
+                    if submitted:
+                        if not reviewer_name.strip():
+                            st.warning("Please enter the reviewer name.")
+                        elif not reviewer_notes.strip():
+                            st.warning("Please enter reviewer notes.")
+                        else:
+                            try:
+                                response = httpx.post(
+                                    f"{API_BASE_URL}/compliance-checks/"
+                                    f"{check_id}/human-review",
+                                    json={
+                                        "decision": decision,
+                                        "reviewer_name": reviewer_name.strip(),
+                                        "reviewer_notes": reviewer_notes.strip(),
+                                    },
+                                    timeout=10.0,
+                                )
+
+                                response.raise_for_status()
+                                st.success("Human review saved successfully.")
+                                st.rerun()
+
+                            except httpx.HTTPError as exc:
+                                st.error(f"Could not save human review: {exc}")
+
+                st.divider()
+                st.write("### Review history")
+
+                try:
+                    history_response = httpx.get(
+                        f"{API_BASE_URL}/compliance-checks/"
+                        f"{check_id}/human-reviews",
+                        timeout=10.0,
+                    )
+                    history_response.raise_for_status()
+
+                    history = history_response.json().get("human_reviews", [])
+
+                    if history:
+                        for review in history:
+                            st.markdown(
+                                f"**Decision:** `{review.get('decision', 'Unknown')}`"
+                            )
+                            st.write(
+                                f"**Reviewer:** {review.get('reviewer_name', 'Unknown')}"
+                            )
+                            st.write(
+                                f"**Notes:** {review.get('reviewer_notes', 'None')}"
+                            )
+                            st.caption(
+                                f"Recorded: {review.get('created_at', 'Unknown')}"
+                            )
+                            st.divider()
+                    else:
+                        st.info("No human reviews recorded yet.")
+
+                except httpx.HTTPError as exc:
+                    st.error(f"Could not load review history: {exc}")
+
+    st.subheader("Other assessment records")
+
+    other_checks = [
+        check for check in checks
+        if str(check.get("assessment_status", "")).lower()
+        != "requires_manual_review"
+    ]
+
+    if other_checks:
+        for check in other_checks:
+            st.write(
+                f"Check #{check.get('id')} â€” "
+                f"{check.get('assessment_status', 'Unknown')}"
+            )
+    else:
+        st.info("No other assessment records.")
 
 st.divider()
-st.caption("Arvyn • Regulatory traceability with human oversight")
+st.caption("Arvyn â€¢ Regulatory traceability with human oversight")

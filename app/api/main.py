@@ -1,10 +1,9 @@
-
 import json
 from pathlib import Path
 from typing import Literal
 
 from fastapi import FastAPI, HTTPException
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 from sqlalchemy import select
 
 from app.compliance.evidence_assessment import (
@@ -12,7 +11,11 @@ from app.compliance.evidence_assessment import (
     suggest_requirement_matches,
 )
 from app.core.config import settings
-from app.db.models import ComplianceCheck, RegulatoryRequirement
+from app.db.models import (
+    ComplianceCheck,
+    HumanReview,
+    RegulatoryRequirement,
+)
 from app.db.session import SessionLocal
 
 
@@ -42,6 +45,27 @@ class ComplianceCheckRequest(BaseModel):
 
 class EvidenceAssessmentRequest(BaseModel):
     assessment_notes: str
+
+class HumanReviewRequest(BaseModel):
+    decision: Literal[
+        "supported",
+        "not_supported",
+        "additional_evidence_required",
+    ]
+
+    reviewer_name: str = Field(min_length=1, max_length=200)
+
+    reviewer_notes: str = Field(min_length=1, max_length=5000)
+
+class RequirementMatchRequest(BaseModel):
+    evidence_description: str = Field(
+        min_length=1,
+        max_length=5000,
+        description=(
+            "Description of the evidence to match against "
+            "regulatory requirements."
+        ),
+    )
 
 
 @app.get("/")
@@ -211,9 +235,12 @@ def list_compliance_checks():
 
     finally:
         session.close()
+
+
 @app.get("/requirements/{requirement_id}")
 def get_requirement_detail(requirement_id: int):
     session = SessionLocal()
+
     try:
         requirement = session.get(
             RegulatoryRequirement,
@@ -264,6 +291,8 @@ def get_requirement_detail(requirement_id: int):
 
     finally:
         session.close()
+
+
 @app.post("/compliance-checks/{check_id}/assess")
 def assess_compliance_check(
     check_id: int,
@@ -313,8 +342,20 @@ def assess_compliance_check(
     finally:
         session.close()
 
+
 @app.post("/requirements/match")
-def match_requirements(request: EvidenceAssessmentRequest):
+def match_requirements(request: RequirementMatchRequest):
+    evidence_description = request.evidence_description.strip()
+
+    if not evidence_description:
+        raise HTTPException(
+            status_code=422,
+            detail=(
+                "Evidence description must not be empty "
+                "or whitespace only."
+            ),
+        )
+
     session = SessionLocal()
 
     try:
@@ -334,8 +375,8 @@ def match_requirements(request: EvidenceAssessmentRequest):
         ]
 
         matches = suggest_requirement_matches(
-            request.assessment_notes,
-            candidates,
+            evidence_description=evidence_description,
+            requirements=candidates,
         )
 
         return {
@@ -353,6 +394,95 @@ def match_requirements(request: EvidenceAssessmentRequest):
                     "review_required": match.review_required,
                 }
                 for match in matches
+            ],
+        }
+
+    finally:
+        session.close()
+
+
+@app.post("/compliance-checks/{check_id}/human-review")
+def create_human_review(
+    check_id: int,
+    request: HumanReviewRequest,
+):
+    session = SessionLocal()
+
+    try:
+        check = session.get(ComplianceCheck, check_id)
+
+        if check is None:
+            raise HTTPException(
+                status_code=404,
+                detail="Compliance check not found.",
+            )
+
+        review = HumanReview(
+            compliance_check_id=check_id,
+            decision=request.decision,
+            reviewer_name=request.reviewer_name.strip(),
+            reviewer_notes=request.reviewer_notes.strip(),
+        )
+
+        if not review.reviewer_name or not review.reviewer_notes:
+            raise HTTPException(
+                status_code=422,
+                detail="Reviewer name and notes cannot be blank.",
+            )
+
+        session.add(review)
+        session.commit()
+        session.refresh(review)
+
+        return {
+            "message": "Human review recorded successfully.",
+            "id": review.id,
+            "compliance_check_id": review.compliance_check_id,
+            "decision": review.decision,
+            "reviewer_name": review.reviewer_name,
+            "reviewer_notes": review.reviewer_notes,
+            "created_at": review.created_at,
+        }
+
+    except Exception:
+        session.rollback()
+        raise
+
+    finally:
+        session.close()
+
+
+@app.get("/compliance-checks/{check_id}/human-reviews")
+def list_human_reviews(check_id: int):
+    session = SessionLocal()
+
+    try:
+        check = session.get(ComplianceCheck, check_id)
+
+        if check is None:
+            raise HTTPException(
+                status_code=404,
+                detail="Compliance check not found.",
+            )
+
+        reviews = session.scalars(
+            select(HumanReview)
+            .where(HumanReview.compliance_check_id == check_id)
+            .order_by(HumanReview.created_at.desc(), HumanReview.id.desc())
+        ).all()
+
+        return {
+            "compliance_check_id": check_id,
+            "count": len(reviews),
+            "human_reviews": [
+                {
+                    "id": review.id,
+                    "decision": review.decision,
+                    "reviewer_name": review.reviewer_name,
+                    "reviewer_notes": review.reviewer_notes,
+                    "created_at": review.created_at,
+                }
+                for review in reviews
             ],
         }
 
