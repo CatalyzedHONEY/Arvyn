@@ -97,7 +97,8 @@ if page == "Dashboard":
         checks = checks_data.get("compliance_checks", [])
         col2.metric("Pending Reviews", sum(
             1 for check in checks
-            if str(check.get("status", "")).lower() == "pending"
+            if str(check.get("assessment_status", "")).lower()
+            == "requires_manual_review"
         ))
         col3.metric("Evidence Checks", checks_data.get("count", len(checks)))
     else:
@@ -295,12 +296,40 @@ elif page == "Human Review":
     else:
         checks = checks_data.get("compliance_checks", [])
 
+        # Load review history once per check so completed reviews leave the queue.
+        review_history_by_check = {}
+        reviewed_check_ids = set()
+
+        for check in checks:
+            check_id = check.get("id")
+            if check_id is None:
+                continue
+
+            try:
+                history_response = httpx.get(
+                    f"{API_BASE_URL}/compliance-checks/{check_id}/human-reviews",
+                    timeout=10.0,
+                )
+                history_response.raise_for_status()
+                history = history_response.json().get("human_reviews", [])
+                review_history_by_check[check_id] = history
+
+                if history:
+                    reviewed_check_ids.add(check_id)
+
+            except httpx.HTTPError as exc:
+                review_history_by_check[check_id] = None
+                st.warning(
+                    f"Could not load review history for Check #{check_id}: {exc}"
+                )
+
         st.subheader("Pending human reviews")
 
         pending = [
             check for check in checks
             if str(check.get("assessment_status", "")).lower()
             == "requires_manual_review"
+            and check.get("id") not in reviewed_check_ids
         ]
 
         st.metric("Awaiting human review", len(pending))
@@ -389,14 +418,7 @@ elif page == "Human Review":
                 st.write("### Review history")
 
                 try:
-                    history_response = httpx.get(
-                        f"{API_BASE_URL}/compliance-checks/"
-                        f"{check_id}/human-reviews",
-                        timeout=10.0,
-                    )
-                    history_response.raise_for_status()
-
-                    history = history_response.json().get("human_reviews", [])
+                    history = review_history_by_check.get(check_id)
 
                     if history:
                         for review in history:
@@ -418,6 +440,43 @@ elif page == "Human Review":
 
                 except httpx.HTTPError as exc:
                     st.error(f"Could not load review history: {exc}")
+
+    st.subheader("Reviewed assessments")
+
+    reviewed_checks = [
+        check for check in checks
+        if check.get("id") in reviewed_check_ids
+    ]
+
+    if reviewed_checks:
+        for check in reviewed_checks:
+            check_id = check.get("id")
+            status = check.get("assessment_status", "Unknown")
+            history = review_history_by_check.get(check_id) or []
+
+            with st.expander(
+                f"Check #{check_id} — {status} — Human review recorded"
+            ):
+                if history:
+                    for review in history:
+                        st.markdown(
+                            f"**Decision:** `{review.get('decision', 'Unknown')}`"
+                        )
+                        st.write(
+                            f"**Reviewer:** {review.get('reviewer_name', 'Unknown')}"
+                        )
+                        st.write(
+                            f"**Notes:** {review.get('reviewer_notes', 'None')}"
+                        )
+                        st.caption(
+                            f"Recorded: {review.get('created_at', 'Unknown')}"
+                        )
+                        st.divider()
+                else:
+                    st.info("Review history unavailable.")
+
+    else:
+        st.info("No human reviews have been recorded yet.")
 
     st.subheader("Other assessment records")
 
