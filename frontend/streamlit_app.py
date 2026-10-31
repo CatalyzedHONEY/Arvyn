@@ -1,6 +1,7 @@
 ﻿
 import streamlit as st
 import httpx
+import pandas as pd
 
 API_BASE_URL = "http://127.0.0.1:8000"
 
@@ -322,7 +323,50 @@ elif page == "Human Review":
                 st.warning(
                     f"Could not load review history for Check #{check_id}: {exc}"
                 )
+                # Export all assessments and their latest human-review details.
+        export_rows = []
 
+        for check in checks:
+            check_id = check.get("id")
+            history = review_history_by_check.get(check_id) or []
+
+            latest_review = (
+                max(
+                    history,
+                    key=lambda review: review.get("created_at") or "",
+                )
+                if history
+                else {}
+            )
+
+            export_rows.append(
+                {
+                    "Check ID": check_id,
+                    "Requirement ID": check.get("requirement_id"),
+                    "Requirement Identifier": check.get(
+                        "requirement_identifier"
+                    ),
+                    "Requirement": check.get("requirement_text"),
+                    "Evidence": check.get("evidence_description"),
+                    "Assessment Status": check.get("assessment_status"),
+                    "Review Decision": latest_review.get("decision"),
+                    "Reviewer": latest_review.get("reviewer_name"),
+                    "Review Notes": latest_review.get("reviewer_notes"),
+                    "Review Timestamp": latest_review.get("created_at"),
+                }
+            )
+
+        if export_rows:
+            export_df = pd.DataFrame(export_rows)
+
+            st.download_button(
+                label="Download assessments as CSV",
+                data=export_df.to_csv(index=False).encode("utf-8"),
+                file_name="compliance_assessments.csv",
+                mime="text/csv",
+            )
+        else:
+            st.info("No assessments available to export.")
         st.subheader("Pending human reviews")
 
         pending = [
