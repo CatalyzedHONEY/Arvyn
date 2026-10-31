@@ -431,6 +431,15 @@ def create_human_review(
             )
 
         session.add(review)
+
+        status_by_decision = {
+            "supported": "supported",
+            "not_supported": "insufficient_evidence",
+            "additional_evidence_required": "requires_manual_review",
+        }
+
+        check.assessment_status = status_by_decision[request.decision]
+
         session.commit()
         session.refresh(review)
 

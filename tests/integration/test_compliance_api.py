@@ -53,10 +53,20 @@ def test_missing_compliance_check_returns_404():
 
     assert response.status_code == 404
 
-
 def test_assessment_requires_manual_review_for_described_evidence():
+    create_response = client.post(
+        "/compliance-checks",
+        json={
+            "requirement_id": 1,
+            "evidence_description": "Testing evidence with a brief description.",
+        },
+    )
+
+    assert create_response.status_code == 200
+    check_id = create_response.json()["id"]
+
     response = client.post(
-        "/compliance-checks/2/assess",
+        f"/compliance-checks/{check_id}/assess",
         json={
             "assessment_notes": "Testing assessment integration.",
         },
