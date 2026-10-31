@@ -21,7 +21,7 @@ def fetch_api_data(endpoint: str):
 
 st.set_page_config(
     page_title="Arvyn | Compliance Intelligence",
-    page_icon="ðŸ›¡ï¸",
+    page_icon="Shield",
     layout="wide",
 )
 
@@ -49,7 +49,7 @@ st.markdown(
 )
 
 with st.sidebar:
-    st.markdown("# ðŸ›¡ï¸ Arvyn")
+    st.markdown("# Shield Arvyn")
     st.caption("Compliance Intelligence")
     st.divider()
 
@@ -65,7 +65,7 @@ with st.sidebar:
     )
 
     st.divider()
-    st.caption("MVP â€¢ Human-led compliance decisions")
+    st.caption("MVP • Human-led compliance decisions")
 
 st.markdown(
     """
@@ -140,7 +140,7 @@ elif page == "Regulatory Requirements":
         requirements = requirements_data.get("requirements", [])
 
         st.caption(
-            f"Showing {len(requirements)} requirements Â· "
+            f"Showing {len(requirements)} requirements · "
             f"Validation status: {requirements_data.get('validation_status', 'Unknown')}"
         )
 
@@ -175,7 +175,7 @@ elif page == "Regulatory Requirements":
                 )
 
                 with st.expander(
-                    f"{identifier} â€” "
+                    f"{identifier} — "
                     f"Clause: {item.get('clause_reference') or 'Unknown'}"
                 ):
                     st.write("**Requirement text**")
@@ -385,7 +385,7 @@ elif page == "Human Review":
             check_id = check.get("id")
 
             with st.expander(
-                f"Check #{check_id} â€” "
+                f"Check #{check_id} — "
                 f"Requirement #{check.get('requirement_id', 'Unknown')}"
             ):
                 st.write("**Regulatory requirement**")
@@ -533,11 +533,11 @@ elif page == "Human Review":
     if other_checks:
         for check in other_checks:
             st.write(
-                f"Check #{check.get('id')} â€” "
+                f"Check #{check.get('id')} — "
                 f"{check.get('assessment_status', 'Unknown')}"
             )
     else:
         st.info("No other assessment records.")
 
 st.divider()
-st.caption("Arvyn â€¢ Regulatory traceability with human oversight")
+st.caption("Arvyn • Regulatory traceability with human oversight")
