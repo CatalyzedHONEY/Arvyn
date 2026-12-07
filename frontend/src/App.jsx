@@ -76,6 +76,9 @@ function App() {
       const nextChecks = checkData.compliance_checks || [];
       setChecks(nextChecks);
       setApiState("online");
+      // Render the workspace once its primary data is ready; review-history
+      // lookups are supplementary and should not hold the dashboard skeletons.
+      setLoading(false);
       const histories = await Promise.all(nextChecks.map(async (check) => {
         try {
           const data = await request(`/compliance-checks/${check.id}/human-reviews`);
