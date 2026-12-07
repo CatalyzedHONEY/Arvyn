@@ -25,6 +25,7 @@ Arvyn is a prototype for organizing regulatory requirements, linking them to sou
 - Pydantic Settings
 - PyMuPDF
 - pytest
+- React and Vite for the web interface
 
 Additional dependencies are listed in `requirements.txt`.
 
@@ -39,7 +40,10 @@ app/
   ingestion/    Regulatory extraction and review scripts
 data/
   regulatory/   Source document and generated audit files
-frontend/       Frontend project files
+frontend/
+  src/          React application
+  streamlit_app.py  Previous Streamlit interface, retained as fallback
+  package.json  Frontend scripts and dependencies
 scripts/        Utility scripts
 tests/          Automated tests
 README.md
@@ -120,6 +124,30 @@ Useful endpoints include:
 - `POST /compliance-checks/{check_id}/assess`
 
 Use `/docs` to inspect the current request and response schemas.
+
+## Run the web interface
+
+In a second terminal, from the repository root:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite (normally `http://localhost:5173`). During local development, Vite proxies API requests to `https://arvyn-gflo.onrender.com`. To use another API, set `VITE_API_PROXY_TARGET` before starting Vite.
+
+For a production build:
+
+```bash
+cd frontend
+npm run build
+npm run preview
+```
+
+Before building for production preview, create `.env.production` from `.env.example` and set `VITE_API_BASE_URL` to the FastAPI service URL. When hosting the built frontend separately, set that same variable in the host's build environment. Set `FRONTEND_ORIGINS` on the API service to a JSON array containing the exact frontend origin, for example `["https://your-arvyn-site.example"]`, plus any local origins you need. The API only allows browser requests from those origins.
+
+The backend is currently configured in the frontend proxy for `https://arvyn-gflo.onrender.com`. The root `netlify.toml` deploys `frontend/dist` as a static site. In Netlify, set `VITE_API_BASE_URL` to the FastAPI service URL. After the site is created, add its assigned origin to `FRONTEND_ORIGINS` on the API service and redeploy the API.
 
 ## Run tests
 
